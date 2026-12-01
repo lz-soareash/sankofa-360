@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block body_class %}page-credits{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <p class="page-hero__meta"><span>Créditos</span><span aria-hidden="true">·</span><span>Tipografia, imagens e código</span></p>
+    <h1>Quem fez e com o que</h1>
+    <p class="page-hero__lede">Transparência sobre tipografia, ilustrações, código e conteúdo. Nenhuma imagem de terceiros é usada sem licença, autoria e legenda.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container--narrow">
+    <div class="prose">
+      <h2>Tipografia</h2>
+      <p>As fontes são auto-hospedadas: nenhum pedido é feito a servidores de terceiros durante a leitura.</p>
+    </div>
+
+    <table class="credits-table credits-table--spaced">
+      <caption>Fontes tipográficas</caption>
+      <thead>
+        <tr>
+          <th scope="col">Fonte</th>
+          <th scope="col">Uso</th>
+          <th scope="col">Licença</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Fraunces</th>
+          <td>Títulos e textos de destaque</td>
+          <td>SIL Open Font License 1.1 · <a href="{{ base }}assets/fonts/OFL-Fraunces.txt">texto da licença</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Archivo</th>
+          <td>Texto corrido, navegação e interface</td>
+          <td>SIL Open Font License 1.1 · <a href="{{ base }}assets/fonts/OFL-Archivo.txt">texto da licença</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="prose prose--spaced">
+      <h2>Ilustrações</h2>
+      <p>O projeto usa dois desenhos vetoriais originais, criados para o Sankofa 360:</p>
+      <ul>
+        <li><strong>sankofa-passaro.svg</strong> — pássaro estilizado com a cabeça voltada para trás, inspirado no símbolo Adinkra do povo Akan.</li>
+        <li><strong>sankofa-coracao.svg</strong> — variante em coração, com espirais internas, associada à mesma tradição.</li>
+      </ul>
+      <p>Os desenhos não reproduzem um tecido histórico específico. São interpretações gráficas do projeto, creditadas como obra original. O símbolo cultural pertence à tradição Akan e é usado aqui com nome, origem e significado.</p>
+
+      <h2>Imagens de pessoas e acontecimentos</h2>
+      <p>Não há fotografias, pinturas ou gravuras de terceiros no site. Os perfis de personalidades usam placas tipográficas. Essa escolha evita usar imagens sem licença clara, sem autoria ou sem contexto — e evita gerar imagens artificiais de pessoas reais.</p>
+
+      <h2>Código e conteúdo</h2>
+      <p>O site é construído com HTML5, CSS3 e JavaScript sem bibliotecas de interface. A montagem usa Python 3.13 e Jinja2 apenas em tempo de build; a versão publicada é estática e não depende de servidor de aplicação, banco de dados ou APIs externas.</p>
+      <p>Os textos foram produzidos para o projeto com base nas fontes catalogadas. Datas, números e citações devem ser conferidos nas referências indicadas em cada seção.</p>
+
+      <h2>Referências</h2>
+      <p>O catálogo completo, com instituição, autoria, data de publicação e data de acesso, está na página de <a href="{{ base }}referencias/index.html">Referências</a>.</p>
+
+      <div class="callout callout--wide">
+        <span class="callout__title">Correções</span>
+        <p>Se você encontrar um erro factual, uma data inconsistente ou uma fonte mal atribuída, o projeto deve ser corrigido — não defendido. A precisão histórica tem prioridade sobre a fluidez do texto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

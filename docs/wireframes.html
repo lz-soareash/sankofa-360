@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankofa 360 — Wireframes de baixa fidelidade</title>
+<style>
+  :root{
+    --paper:#f4f1ea;
+    --ink:#1b1a17;
+    --line:#9a9488;
+    --soft:#ddd7cb;
+    --muted:#6f6a60;
+    --gold:#b08a2e;
+    --terracotta:#a9542f;
+    --white:#fffdf8;
+    --shadow:0 1px 0 rgba(0,0,0,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font:14px/1.55 "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  a{color:inherit}
+  .doc{max-width:1240px;margin:0 auto;padding:28px 22px 80px}
+  .doc-head{border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:28px}
+  .doc-head h1{font:600 30px/1.1 Georgia, "Times New Roman", serif;margin:0 0 8px;letter-spacing:.01em}
+  .doc-head p{margin:0;color:var(--muted);max-width:820px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin:18px 0 34px;padding:12px 14px;border:1px solid var(--line);background:var(--white)}
+  .legend span{display:inline-flex;align-items:center;gap:7px;font-size:12px}
+  .swatch{width:14px;height:14px;border:1px solid var(--line);display:inline-block}
+  .swatch.gold{background:var(--gold);border-color:var(--gold)}
+  .swatch.terra{background:var(--terracotta);border-color:var(--terracotta)}
+  .swatch.soft{background:var(--soft)}
+  .swatch.ink{background:var(--ink);border-color:var(--ink)}
+  .frame-wrap{margin:0 0 56px}
+  .frame-label{display:flex;align-items:baseline;gap:12px;margin:0 0 10px}
+  .frame-label .num{font:700 12px/1 "Segoe UI",sans-serif;color:var(--terracotta);letter-spacing:.12em}
+  .frame-label h2{font:600 19px/1.2 Georgia,serif;margin:0}
+  .frame-label p{margin:0;color:var(--muted);font-size:12px}
+  .browser{
+    border:1px solid var(--ink);
+    background:var(--white);
+    box-shadow:var(--shadow);
+  }
+  .browser-bar{
+    display:flex;align-items:center;gap:6px;
+    height:28px;padding:0 10px;border-bottom:1px solid var(--line);
+    background:var(--soft);
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--line)}
+  .addr{flex:1;height:14px;margin-left:8px;border:1px solid var(--line);background:var(--white)}
+  .screen{padding:0;overflow:hidden}
+  .wf-header{
+    display:flex;align-items:center;justify-content:space-between;gap:18px;
+    padding:14px 26px;border-bottom:1px solid var(--line);
+  }
+  .brand{font:700 15px/1 Georgia,serif;letter-spacing:.08em}
+  .nav{display:flex;gap:16px;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  .nav b{color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:2px}
+  .hero{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;
+    padding:44px 26px 36px;border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,var(--white),#f7f3ea);
+  }
+  .kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--terracotta);margin:0 0 12px}
+  .display{font:600 clamp(28px,4vw,48px)/1.03 Georgia,serif;margin:0 0 14px;letter-spacing:-.01em}
+  .lede{max-width:46ch;color:var(--muted);margin:0 0 20px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:8px 14px;border:1px solid var(--ink);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+  .btn.primary{background:var(--ink);color:var(--white)}
+  .btn.ghost{background:transparent}
+  .symbol{
+    aspect-ratio:1/1;border:1px dashed var(--line);
+    display:grid;place-items:center;text-align:center;padding:18px;
+    background:repeating-linear-gradient(45deg,#fffdf8,#fffdf8 10px,#f2ede3 10px,#f2ede3 20px);
+  }
+  .symbol .bird{width:62%;height:62%;border:2px solid var(--gold);border-radius:50% 50% 46% 46%;position:relative;opacity:.8}
+  .symbol .bird::before{content:"";position:absolute;width:34%;height:34%;border:2px solid var(--gold);border-radius:50%;right:-6%;top:12%;background:var(--white)}
+  .symbol .bird::after{content:"";position:absolute;width:26%;height:26%;border:2px solid var(--gold);border-radius:50%;right:-20%;top:28%;background:var(--white)}
+  .symbol small{position:absolute;margin-top:112px;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.12em}
+  .section{padding:30px 26px;border-bottom:1px solid var(--line)}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}
+  .section-head h3{font:600 22px/1.2 Georgia,serif;margin:0}
+  .section-head span{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .manifesto{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+  .manifesto .big{font:600 21px/1.35 Georgia,serif;margin:0}
+  .manifesto .small{color:var(--muted);margin:0}
+  .journeys{display:grid;gap:0;border-top:1px solid var(--line)}
+  .journey{
+    display:grid;grid-template-columns:64px 1fr 1fr 28px;gap:18px;align-items:center;
+    padding:14px 0;border-bottom:1px solid var(--line);
+  }
+  .journey .n{font:600 22px/1 Georgia,serif;color:var(--gold)}
+  .journey h4{font:600 16px/1.2 Georgia,serif;margin:0}
+  .journey p{margin:0;color:var(--muted);font-size:12px}
+  .journey .arrow{font-size:18px;color:var(--terracotta);text-align:right}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .box{border:1px solid var(--line);padding:14px;background:var(--white)}
+  .box h4{font:600 14px/1.2 Georgia,serif;margin:0 0 8px}
+  .box p{margin:0;color:var(--muted);font-size:12px}
+  .timeline-mini{display:grid;gap:10px}
+  .tl-item{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--soft)}
+  .tl-item .y{font:600 13px/1 Georgia,serif;color:var(--terracotta)}
+  .tl-item p{margin:0;font-size:12px;color:var(--muted)}
+  .people-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .person{border:1px solid var(--line);padding:10px;background:var(--white)}
+  .portrait{aspect-ratio:3/4;border:1px dashed var(--line);display:grid;place-items:center;color:var(--muted);font:600 24px/1 Georgia,serif;background:repeating-linear-gradient(0deg,#fffdf8,#fffdf8 8px,#f3eee5 8px,#f3eee5 16px);margin-bottom:8px}
+  .person b{display:block;font-size:12px}
+  .person span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .footer-wf{padding:22px 26px;display:flex;justify-content:space-between;gap:18px;background:var(--ink);color:var(--white);font-size:11px}
+  .footer-wf .cols{display:flex;gap:28px;flex-wrap:wrap}
+  .footer-wf b{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#cfc6b4;margin-bottom:4px}
+  .footer-wf a{color:#f4ede1;text-decoration:none}
+  .journey-screen .hero{grid-template-columns:1fr;padding:34px 26px 28px}
+  .breadcrumb{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 12px}
+  .journey-layout{display:grid;grid-template-columns:220px 1fr;gap:28px;padding:28px 26px}
+  .toc{border-right:1px solid var(--line);padding-right:18px}
+  .toc h4{font:600 12px/1.2 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.12em;margin:0 0 10px;color:var(--muted)}
+  .toc ol{margin:0;padding-left:18px;color:var(--muted);font-size:12px;display:grid;gap:8px}
+  .toc li.active{color:var(--ink);font-weight:600}
+  .article{max-width:680px}
+  .article h2{font:600 28px/1.15 Georgia,serif;margin:0 0 12px}
+  .article p{margin:0 0 14px;color:#3b3831}
+  .article .lead{font-size:15px;color:var(--ink)}
+  .article .source{margin:14px 0 26px;border:1px solid var(--soft);padding:10px 12px;font-size:11px;color:var(--muted);background:#faf7f0}
+  .article .source b{color:var(--ink)}
+  .article .quote{border-left:3px solid var(--gold);padding:6px 0 6px 16px;margin:22px 0;font:italic 17px/1.5 Georgia,serif;color:#3b3831}
+  .related{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+  .related .box p{font-size:11px}
+  .filter-bar{display:flex;flex-wrap:wrap;gap:8px;padding:0 26px 22px}
+  .chip{border:1px solid var(--line);padding:7px 11px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;background:var(--white)}
+  .chip.active{background:var(--ink);color:var(--white);border-color:var(--ink)}
+  .timeline-full{padding:8px 26px 34px}
+  .tl-row{display:grid;grid-template-columns:1fr 56px 1fr;gap:14px;align-items:start;margin:0 0 12px}
+  .tl-row .card{border:1px solid var(--line);background:var(--white);padding:12px}
+  .tl-row .card h4{font:600 14px/1.2 Georgia,serif;margin:0 0 6px}
+  .tl-row .card p{margin:0;font-size:11px;color:var(--muted)}
+  .tl-row .mid{display:grid;place-items:center;position:relative;min-height:74px}
+  .tl-row .mid::before{content:"";position:absolute;top:0;bottom:0;width:1px;background:var(--gold)}
+  .tl-row .mid span{position:relative;background:var(--paper);border:1px solid var(--gold);padding:3px 5px;font:600 10px/1 "Segoe UI",sans-serif;color:var(--terracotta)}
+  .tl-row.right .card{grid-column:3}
+  .tl-row.right .mid{grid-column:2}
+  .tl-row.right .spacer{grid-column:1;grid-row:1}
+  .people-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:0 26px 30px}
+  .people-grid .person{padding:8px}
+  .note{font-size:11px;color:var(--muted);padding:0 26px 24px;margin:0}
+  .mobile-row{display:grid;grid-template-columns:360px 360px;gap:34px;align-items:start;justify-content:start}
+  .phone{border:2px solid var(--ink);border-radius:22px;background:var(--white);overflow:hidden;box-shadow:var(--shadow)}
+  .phone .notch{height:22px;background:var(--ink);border-radius:0 0 12px 12px;margin:0 34%;}
+  .phone .p-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-bottom:1px solid var(--line)}
+  .phone .p-head .brand{font-size:11px}
+  .phone .burger{width:18px;height:12px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);position:relative}
+  .phone .burger::after{content:"";position:absolute;top:4px;left:0;right:0;height:2px;background:var(--ink)}
+  .phone .p-hero{padding:22px 14px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fffdf8,#f7f3ea)}
+  .phone .p-hero .display{font-size:26px;margin-bottom:8px}
+  .phone .p-hero .lede{font-size:12px;margin-bottom:12px}
+  .phone .p-symbol{height:120px;margin:12px 0;border:1px dashed var(--line);display:grid;place-items:center;font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);background:repeating-linear-gradient(45deg,#fffdf8,#fffdf8 8px,#f2ede3 8px,#f2ede3 16px)}
+  .phone .p-section{padding:16px 14px;border-bottom:1px solid var(--line)}
+  .phone .p-section h4{font:600 15px/1.2 Georgia,serif;margin:0 0 10px}
+  .phone .p-journey{display:grid;grid-template-columns:30px 1fr 14px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--soft)}
+  .phone .p-journey .n{font:600 14px/1 Georgia,serif;color:var(--gold)}
+  .phone .p-journey b{font-size:11px;display:block}
+  .phone .p-journey span{font-size:9px;color:var(--muted)}
+  .phone .p-toc{display:flex;gap:6px;overflow:hidden;padding:10px 14px;border-bottom:1px solid var(--line)}
+  .phone .p-toc span{border:1px solid var(--line);padding:5px 7px;font-size:9px;white-space:nowrap}
+  .phone .p-article{padding:16px 14px}
+  .phone .p-article h3{font:600 19px/1.2 Georgia,serif;margin:0 0 8px}
+  .phone .p-article p{font-size:11px;margin:0 0 10px;color:#3b3831}
+  .phone .p-article .source{font-size:9px;border:1px solid var(--soft);padding:7px;color:var(--muted);background:#faf7f0}
+  .annotation{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--terracotta);color:var(--white);font:700 10px/1 "Segoe UI",sans-serif;margin-right:4px}
+  .annotations{margin:12px 0 0;padding:14px 16px;border-left:3px solid var(--gold);background:#faf7f0}
+  .annotations h3{font:600 13px/1.2 "Segoe UI",sans-serif;margin:0 0 8px;text-transform:uppercase;letter-spacing:.1em}
+  .annotations ol{margin:0;padding-left:20px;font-size:12px;color:#3b3831}
+  .annotations li{margin:0 0 5px}
+  .small{font-size:12px;color:var(--muted)}
+  @media (max-width:980px){
+    .hero,.manifesto,.split,.journey-layout{grid-template-columns:1fr}
+    .people-strip,.people-grid{grid-template-columns:repeat(2,1fr)}
+    .mobile-row{grid-template-columns:1fr;justify-items:center}
+    .journey{grid-template-columns:44px 1fr 24px}
+    .journey p{display:none}
+    .tl-row{grid-template-columns:1fr}
+    .tl-row .mid{display:none}
+    .tl-row.right .card{grid-column:1}
+  }
+  @media print{
+    body{background:#fff}
+    .doc{max-width:none;padding:0}
+    .browser{box-shadow:none}
+    .frame-wrap{page-break-inside:avoid}
+    .annotations{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="doc">
+  <header class="doc-head">
+    <h1>Sankofa 360 — Wireframes de baixa fidelidade</h1>
+    <p>Estrutura visual proposta para a experiência. Os quadros indicam hierarquia, navegação e densidade de conteúdo; não definem ainda tipografia, texturas ou imagens finais.</p>
+    <div class="meta">
+      <span>Fase 0 — planejamento</span>
+      <span>Versão 1</span>
+      <span>26/11/2026</span>
+      <span>4 telas + 1 arquivada</span>
+    </div>
+  </header>
+
+  <div class="legend">
+    <span><i class="swatch ink"></i> Estrutura / texto</span>
+    <span><i class="swatch gold"></i> Ênfase cultural / linhas</span>
+    <span><i class="swatch terra"></i> Ação / link</span>
+    <span><i class="swatch soft"></i> Área de conteúdo</span>
+    <span><b>Caixas tracejadas</b> = imagem ou símbolo a definir</span>
+  </div>
+
+  <div class="legend" style="border-left:4px solid var(--terracotta);background:#fdf6ee">
+    <span><b>Diretriz desktop first:</b> a experiência é feita para computadores, notebooks e projetores (1366×768 e 1920×1080). Não há interface mobile. A moldura 05 está arquivada.</span>
+  </div>
+
+  <!-- 1. HOME -->
+  <section class="frame-wrap" id="home">
+    <div class="frame-label">
+      <span class="num">01</span>
+      <h2>Início — desktop</h2>
+      <p>Apresentação, manifesto, seis jornadas, linha do tempo e personalidades.</p>
+    </div>
+    <div class="browser">
+      <div class="browser-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><div class="addr"></div></div>
+      <div class="screen">
+        <header class="wf-header">
+          <div class="brand">SANKOFA 360</div>
+          <nav class="nav">
+            <b>Início</b><span>Sankofa</span><span>Jornadas</span><span>Linha do tempo</span><span>Personalidades</span><span>Referências</span><span>Sobre</span>
+          </nav>
+        </header>
+
+        <section class="hero">
+          <div>
+            <p class="kicker">Experiência digital educativa</p>
+            <h2 class="display">Voltar ao passado<br>para transformar o presente.</h2>
+            <p class="lede">Uma travessia por ancestralidade, história, cultura e resistência negra. Seis jornadas para compreender o Brasil e imaginar outros futuros.</p>
+            <div class="btns">
+              <span class="btn primary">Começar a jornada</span>
+              <span class="btn ghost">Conhecer o Sankofa</span>
+            </div>
+          </div>
+          <div class="symbol" aria-label="Espaço reservado para o símbolo Sankofa">
+            <div class="bird"></div>
+            <small>Símbolo Sankofa · SVG original</small>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head"><h3>Uma história que não começa na escravização</h3><span>Manifesto</span></div>
+          <div class="manifesto">
+            <p class="big">Antes do cativeiro, havia cidades, ciência, arte, comércio e formas de organização. Depois dele, também.</p>
+            <p class="small">O Sankofa 360 apresenta a história da população negra como história de ancestralidade, diversidade, conhecimento, resistência, identidade e transformação. O passado não é apenas ferida: é fonte de vida e de futuro.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head"><h3>Seis jornadas</h3><span>Explore por tema</span></div>
+          <div class="journeys">
+            <div class="journey"><span class="n">01</span><h4>Raízes e ancestralidade</h4><p>África, diversidade, conhecimento e heranças.</p><span class="arrow">→</span></div>
+            <div class="journey"><span class="n">02</span><h4>Memória, escravização e resistência</h4><p>Tráfico, cativeiro, quilombos e lutas.</p><span class="arrow">→</span></div>
+            <div class="journey"><span class="n">03</span><h4>Abolição e luta por direitos</h4><p>1888, pós-abolição e conquistas.</p><span class="arrow">→</span></div>
+            <div class="journey"><span class="n">04</span><h4>Cultura, identidade e contribuições</h4><p>Literatura, música, ciência e artes.</p><span class="arrow">→</span></div>
+            <div class="journey"><span class="n">05</span><h4>Racismo e sociedade contemporânea</h4><p>Estruturas, dados e enfrentamento.</p><span class="arrow">→</span></div>
+            <div class="journey"><span class="n">06</span><h4>Reflexão e transformação</h4><p>Memória, responsabilidade e futuro.</p><span class="arrow">→</span></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="split">
+            <div>
+              <div class="section-head"><h3>Linha do tempo</h3><span>Do continente ao presente</span></div>
+              <div class="timeline-mini">
+                <div class="tl-item"><span class="y">séc. XI</span><p>Grande Zimbábue e as cidades de pedra.</p></div>
+                <div class="tl-item"><span class="y">1695</span><p>Morte de Zumbi dos Palmares.</p></div>
+                <div class="tl-item"><span class="y">1888</span><p>Lei Áurea: fim formal da escravidão.</p></div>
+                <div class="tl-item"><span class="y">1988</span><p>Constituição e direitos quilombolas.</p></div>
+                <div class="tl-item"><span class="y">2023</span><p>20 de novembro se torna feriado nacional.</p></div>
+              </div>
+              <p class="small" style="margin-top:12px">Ver linha do tempo completa →</p>
+            </div>
+            <div>
+              <div class="section-head"><h3>Vozes e contribuições</h3><span>Personalidades</span></div>
+              <div class="people-strip" style="grid-template-columns:repeat(2,1fr)">
+                <div class="person"><div class="portrait">C</div><b>Carolina Maria de Jesus</b><span>Literatura</span></div>
+                <div class="person"><div class="portrait">A</div><b>Abdias Nascimento</b><span>Arte e política</span></div>
+                <div class="person"><div class="portrait">J</div><b>Juliano Moreira</b><span>Ciência</span></div>
+                <div class="person"><div class="portrait">L</div><b>Lélia Gonzalez</b><span>Pensamento</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head"><h3>De onde vêm as informações</h3><span>Fontes e créditos</span></div>
+          <div class="split">
+            <div class="box"><h4>Biblioteca de referências</h4><p>Legislação, IBGE, IPEA, UNESCO, museus, arquivos e pesquisa acadêmica. Cada conteúdo indica suas fontes.</p></div>
+            <div class="box"><h4>Compromisso educativo</h4><p>Sem quizzes, sem pontuação, sem coleta de dados. Uma experiência para ler, ver, escutar e refletir.</p></div>
+          </div>
+        </section>
+
+        <footer class="footer-wf">
+          <div><b>SANKOFA 360</b>Experiência educativa sobre Consciência Negra, história e cultura afro-brasileira.</div>
+          <div class="cols">
+            <div><b>Navegar</b><a href="#home">Jornadas</a><br><a href="#timeline">Linha do tempo</a><br><a href="#people">Personalidades</a></div>
+            <div><b>Projeto</b><a href="#home">Sobre</a><br><a href="#home">Referências</a><br><a href="#home">Créditos</a></div>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <div class="annotations">
+      <h3>Decisões desta tela</h3>
+      <ol>
+        <li>O símbolo Sankofa ocupa o hero, mas o texto vem primeiro: a mensagem orienta a experiência.</li>
+        <li>As jornadas são uma lista editorial numerada, não uma grade de cards genéricos.</li>
+        <li>A linha do tempo aparece como amostra, não como bloco dominante.</li>
+        <li>Personalidades entram como “pranchas” tipográficas quando não houver retrato licenciado.</li>
+        <li>Fontes e créditos têm presença explícita desde a home.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 2. JOURNEY -->
+  <section class="frame-wrap" id="journey">
+    <div class="frame-label">
+      <span class="num">02</span>
+      <h2>Jornada — desktop</h2>
+      <p>Leitura longa com índice lateral, fontes por seção e conexões com timeline e personalidades.</p>
+    </div>
+    <div class="browser journey-screen">
+      <div class="browser-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><div class="addr"></div></div>
+      <div class="screen">
+        <header class="wf-header">
+          <div class="brand">SANKOFA 360</div>
+          <nav class="nav"><span>Início</span><span>Sankofa</span><b>Jornadas</b><span>Linha do tempo</span><span>Personalidades</span><span>Referências</span><span>Sobre</span></nav>
+        </header>
+
+        <section class="hero">
+          <div>
+            <p class="breadcrumb">Jornadas / 04</p>
+            <p class="kicker">Cultura, identidade e contribuições</p>
+            <h2 class="display">A produção negra que moldou o Brasil.</h2>
+            <p class="lede">Literatura, música, ciência, artes, esporte e pensamento: uma história de autoria, criação e presença estruturante.</p>
+            <p class="small">Leitura de 9 min · 6 seções · 12 fontes</p>
+          </div>
+        </section>
+
+        <div class="journey-layout">
+          <aside class="toc">
+            <h4>Nesta jornada</h4>
+            <ol>
+              <li class="active">Literatura</li>
+              <li>Música e corpo</li>
+              <li>Religiões de matriz africana</li>
+              <li>Ciência e pensamento</li>
+              <li>Esporte e representatividade</li>
+              <li>Contribuições estruturais</li>
+            </ol>
+            <p class="small" style="margin-top:18px">Fontes desta jornada →</p>
+          </aside>
+
+          <article class="article">
+            <h2>Literatura</h2>
+            <p class="lead">A literatura brasileira foi atravessada por autores negros que inventaram formas de narrar o país — muitas vezes contra o silêncio e o estereótipo.</p>
+            <p>Machado de Assis, Lima Barreto, Carolina Maria de Jesus e Conceição Evaristo são pontos de uma linhagem longa. Cada um, em seu tempo, transformou experiência, memória e linguagem em obra.</p>
+            <div class="source"><b>Fontes desta seção:</b> Instituto Moreira Salles; Academia Brasileira de Letras; pesquisa acadêmica. <span style="color:var(--terracotta)">Ver detalhes →</span></div>
+            <p>O texto completo terá 150–250 palavras por seção, com contexto histórico e links para as fontes. Nenhuma citação será inventada; trechos curtos terão atribuição.</p>
+            <div class="quote">“A literatura não é ornamento: é uma forma de disputar a memória.”<br><span class="small">— exemplo de bloco de citação; a citação final será real e atribuída</span></div>
+            <p>O índice lateral acompanha a leitura e permite saltar entre seções. No mobile, vira um acordeão no topo.</p>
+
+            <h2 style="margin-top:28px">Pessoas relacionadas</h2>
+            <div class="related">
+              <div class="box"><h4>Carolina Maria de Jesus</h4><p>Literatura · 1914–1977</p></div>
+              <div class="box"><h4>Abdias Nascimento</h4><p>Arte e política · 1914–2011</p></div>
+              <div class="box"><h4>Conceição Evaristo</h4><p>Literatura · 1946–</p></div>
+            </div>
+
+            <div class="split" style="margin-top:24px">
+              <div class="box"><h4>Na linha do tempo</h4><p>1944 — Teatro Experimental do Negro<br>1978 — Movimento Negro Unificado</p></div>
+              <div class="box"><h4>Próxima jornada</h4><p>05 — Racismo e sociedade contemporânea →</p></div>
+            </div>
+          </article>
+        </div>
+
+        <footer class="footer-wf">
+          <div><b>SANKOFA 360</b>Conteúdo com fontes e créditos.</div>
+          <div class="cols"><div><b>Navegar</b><a href="#home">Jornadas</a><br><a href="#timeline">Linha do tempo</a></div><div><b>Projeto</b><a href="#home">Referências</a><br><a href="#home">Créditos</a></div></div>
+        </footer>
+      </div>
+    </div>
+    <div class="annotations">
+      <h3>Decisões desta tela</h3>
+      <ol>
+        <li>Índice lateral fixo no desktop; acordeão no mobile.</li>
+        <li>Cada seção tem um bloco de fontes expansível, não apenas a página final de referências.</li>
+        <li>Blocos de citação são reais e atribuídos; não há frases inventadas.</li>
+        <li>Conexões com timeline e personalidades transformam a jornada em parte de um mapa, não em página isolada.</li>
+        <li>“Próxima jornada” mantém a narrativa em movimento.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3. TIMELINE -->
+  <section class="frame-wrap" id="timeline">
+    <div class="frame-label">
+      <span class="num">03</span>
+      <h2>Linha do tempo — desktop</h2>
+      <p>Navegação cronológica com filtros por período e tema, contexto expansível e fontes.</p>
+    </div>
+    <div class="browser">
+      <div class="browser-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><div class="addr"></div></div>
+      <div class="screen">
+        <header class="wf-header">
+          <div class="brand">SANKOFA 360</div>
+          <nav class="nav"><span>Início</span><span>Sankofa</span><span>Jornadas</span><b>Linha do tempo</b><span>Personalidades</span><span>Referências</span><span>Sobre</span></nav>
+        </header>
+
+        <section class="section" style="padding-top:26px">
+          <p class="kicker">Do continente africano ao Brasil contemporâneo</p>
+          <h2 class="display" style="font-size:34px;max-width:760px">Uma história em movimento.</h2>
+          <p class="lede" style="max-width:70ch">Eventos, leis, revoltas, criações e conquistas. Filtre por período ou tema; abra cada evento para ler o contexto e as fontes.</p>
+        </section>
+
+        <div class="filter-bar">
+          <span class="chip active">Todos</span>
+          <span class="chip">África</span>
+          <span class="chip">Colonização</span>
+          <span class="chip">Resistência</span>
+          <span class="chip">Abolição</span>
+          <span class="chip">Direitos</span>
+          <span class="chip">Cultura</span>
+          <span class="chip">Contemporâneo</span>
+        </div>
+
+        <div class="timeline-full">
+          <div class="tl-row">
+            <div class="card"><h4>séc. XI–XV · Grande Zimbábue</h4><p>Arquitetura em pedra, comércio e organização política no sul da África.</p></div>
+            <div class="mid"><span>séc. XI</span></div>
+            <div class="spacer"></div>
+          </div>
+          <div class="tl-row right">
+            <div class="spacer"></div>
+            <div class="mid"><span>1695</span></div>
+            <div class="card"><h4>20/11/1695 · Morte de Zumbi</h4><p>Liderança de Palmares; marco de memória e resistência.</p></div>
+          </div>
+          <div class="tl-row">
+            <div class="card"><h4>1835 · Revolta dos Malês</h4><p>Insurreição de africanos escravizados e libertos em Salvador.</p></div>
+            <div class="mid"><span>1835</span></div>
+            <div class="spacer"></div>
+          </div>
+          <div class="tl-row right">
+            <div class="spacer"></div>
+            <div class="mid"><span>1888</span></div>
+            <div class="card"><h4>13/05/1888 · Lei Áurea</h4><p>Fim formal da escravidão; liberdade sem reparação.</p></div>
+          </div>
+          <div class="tl-row">
+            <div class="card"><h4>1988 · Constituição</h4><p>Direitos culturais e art. 68 do ADCT: terras quilombolas.</p></div>
+            <div class="mid"><span>1988</span></div>
+            <div class="spacer"></div>
+          </div>
+          <div class="tl-row right">
+            <div class="spacer"></div>
+            <div class="mid"><span>2023</span></div>
+            <div class="card"><h4>2023 · 20 de novembro</h4><p>Feriado nacional e endurecimento de penas para crimes raciais.</p></div>
+          </div>
+        </div>
+        <p class="note">Cada evento é um item de lista ordenada, com botão “Ler contexto” e bloco de fontes. Filtros usam `aria-pressed` e atualizam uma região `aria-live`.</p>
+
+        <footer class="footer-wf">
+          <div><b>SANKOFA 360</b>Linha do tempo com fontes verificadas.</div>
+          <div class="cols"><div><b>Navegar</b><a href="#home">Jornadas</a><br><a href="#people">Personalidades</a></div><div><b>Projeto</b><a href="#home">Referências</a><br><a href="#home">Créditos</a></div></div>
+        </footer>
+      </div>
+    </div>
+    <div class="annotations">
+      <h3>Decisões desta tela</h3>
+      <ol>
+        <li>A linha do tempo é uma lista cronológica semântica, não um canvas inacessível.</li>
+        <li>Filtros por período e tema; “Todos” restaura a visão completa.</li>
+        <li>Eventos expansíveis mostram contexto e fontes sem sair da página.</li>
+        <li>Deep links permitem citar um evento específico.</li>
+        <li>A versão mobile usa uma coluna única, com a linha dourada à esquerda.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. PEOPLE -->
+  <section class="frame-wrap" id="people">
+    <div class="frame-label">
+      <span class="num">04</span>
+      <h2>Personalidades — desktop</h2>
+      <p>Galeria filtrável, com pranchas tipográficas quando não houver retrato licenciado.</p>
+    </div>
+    <div class="browser">
+      <div class="browser-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><div class="addr"></div></div>
+      <div class="screen">
+        <header class="wf-header">
+          <div class="brand">SANKOFA 360</div>
+          <nav class="nav"><span>Início</span><span>Sankofa</span><span>Jornadas</span><span>Linha do tempo</span><b>Personalidades</b><span>Referências</span><span>Sobre</span></nav>
+        </header>
+
+        <section class="section" style="padding-top:26px">
+          <p class="kicker">Presenças que transformaram o país</p>
+          <h2 class="display" style="font-size:34px">Vozes, obras e trajetórias.</h2>
+          <p class="lede" style="max-width:70ch">Literatura, música, ciência, política, artes, esporte e pensamento. Filtre por área ou período e conheça cada trajetória com contexto e fontes.</p>
+        </section>
+
+        <div class="filter-bar">
+          <span class="chip active">Todas as áreas</span>
+          <span class="chip">Literatura</span>
+          <span class="chip">Música</span>
+          <span class="chip">Ciência</span>
+          <span class="chip">Política</span>
+          <span class="chip">Artes</span>
+          <span class="chip">Esporte</span>
+          <span class="chip">Pensamento</span>
+        </div>
+
+        <div class="people-grid">
+          <div class="person"><div class="portrait">CMJ</div><b>Carolina Maria de Jesus</b><span>Literatura · 1914–1977</span></div>
+          <div class="person"><div class="portrait">AN</div><b>Abdias Nascimento</b><span>Arte e política · 1914–2011</span></div>
+          <div class="person"><div class="portrait">JM</div><b>Juliano Moreira</b><span>Ciência · 1873–1933</span></div>
+          <div class="person"><div class="portrait">LG</div><b>Lélia Gonzalez</b><span>Pensamento · 1935–1994</span></div>
+          <div class="person"><div class="portrait">MS</div><b>Milton Santos</b><span>Ciência · 1926–2001</span></div>
+          <div class="person"><div class="portrait">LG</div><b>Luiz Gama</b><span>Direito e abolição · 1830–1882</span></div>
+          <div class="person"><div class="portrait">CE</div><b>Conceição Evaristo</b><span>Literatura · 1946–</span></div>
+          <div class="person"><div class="portrait">SC</div><b>Sueli Carneiro</b><span>Filosofia · 1950–</span></div>
+          <div class="person"><div class="portrait">RA</div><b>Rebeca Andrade</b><span>Esporte · 1999–</span></div>
+          <div class="person"><div class="portrait">ZP</div><b>Zumbi dos Palmares</b><span>Resistência · séc. XVII</span></div>
+        </div>
+        <p class="note">Cada card leva a uma página individual com biografia, contribuições, contexto, fontes e relações com as jornadas. Sem favoritos, sem ranking, sem progresso.</p>
+
+        <footer class="footer-wf">
+          <div><b>SANKOFA 360</b>Personalidades com contexto e fontes.</div>
+          <div class="cols"><div><b>Navegar</b><a href="#home">Jornadas</a><br><a href="#timeline">Linha do tempo</a></div><div><b>Projeto</b><a href="#home">Referências</a><br><a href="#home">Créditos</a></div></div>
+        </footer>
+      </div>
+    </div>
+    <div class="annotations">
+      <h3>Decisões desta tela</h3>
+      <ol>
+        <li>Pranchas tipográficas evitam imagens inventadas ou sem licença.</li>
+        <li>Filtros por área e período ajudam a explorar sem gamificar.</li>
+        <li>Páginas individuais permitem links profundos e leitura acessível.</li>
+        <li>A seleção final terá diversidade de áreas, gêneros e períodos.</li>
+        <li>Nenhuma pessoa será incluída sem fonte institucional ou acadêmica.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. MOBILE -->
+  <section class="frame-wrap" id="mobile">
+    <div class="frame-label">
+      <span class="num">05</span>
+      <h2>Mobile — início e jornada <em style="font:400 13px/1 'Segoe UI',sans-serif;color:var(--terracotta)">(arquivado)</em></h2>
+      <p>Fora de escopo pela diretriz desktop first. Mantido apenas como registro histórico da Fase 0.</p>
+    </div>
+    <div class="mobile-row">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="p-head"><div class="brand">SANKOFA 360</div><div class="burger" aria-label="Menu"></div></div>
+        <div class="p-hero">
+          <p class="kicker" style="font-size:9px">Experiência educativa</p>
+          <h2 class="display">Voltar ao passado para transformar o presente.</h2>
+          <p class="lede">Seis jornadas sobre ancestralidade, história, cultura e resistência negra.</p>
+          <div class="btns"><span class="btn primary" style="font-size:10px;min-height:30px">Começar</span><span class="btn ghost" style="font-size:10px;min-height:30px">Sankofa</span></div>
+          <div class="p-symbol">Símbolo Sankofa</div>
+        </div>
+        <div class="p-section">
+          <h4>Seis jornadas</h4>
+          <div class="p-journey"><span class="n">01</span><span><b>Raízes e ancestralidade</b><span>África e heranças</span></span><span>→</span></div>
+          <div class="p-journey"><span class="n">02</span><span><b>Memória e resistência</b><span>Tráfico, quilombos e lutas</span></span><span>→</span></div>
+          <div class="p-journey"><span class="n">03</span><span><b>Abolição e direitos</b><span>1888 e pós-abolição</span></span><span>→</span></div>
+          <div class="p-journey"><span class="n">04</span><span><b>Cultura e contribuições</b><span>Artes, ciência e música</span></span><span>→</span></div>
+        </div>
+        <div class="p-section">
+          <h4>Linha do tempo</h4>
+          <p style="font-size:10px;color:var(--muted);margin:0">Grande Zimbábue · 1695 · 1888 · 1988 · 2023</p>
+        </div>
+        <footer class="footer-wf" style="padding:14px;display:block;font-size:9px"><b>SANKOFA 360</b>Fontes e créditos.</footer>
+      </div>
+
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="p-head"><div class="brand">SANKOFA 360</div><div class="burger" aria-label="Menu"></div></div>
+        <div class="p-hero" style="padding:16px 14px">
+          <p class="breadcrumb" style="font-size:8px;margin-bottom:6px">Jornadas / 04</p>
+          <p class="kicker" style="font-size:9px">Cultura, identidade e contribuições</p>
+          <h2 class="display" style="font-size:22px">A produção negra que moldou o Brasil.</h2>
+          <p class="lede" style="font-size:10px;margin-bottom:0">Leitura de 9 min · 6 seções</p>
+        </div>
+        <div class="p-toc"><span style="background:var(--ink);color:#fff;border-color:var(--ink)">Literatura</span><span>Música</span><span>Religiões</span><span>Ciência</span></div>
+        <div class="p-article">
+          <h3>Literatura</h3>
+          <p>A literatura brasileira foi atravessada por autores negros que inventaram formas de narrar o país — muitas vezes contra o silêncio e o estereótipo.</p>
+          <p>Machado de Assis, Lima Barreto, Carolina Maria de Jesus e Conceição Evaristo são pontos de uma linhagem longa.</p>
+          <div class="source"><b>Fontes desta seção:</b> IMS; ABL; pesquisa acadêmica. Ver detalhes →</div>
+          <p style="margin-top:10px">O texto completo terá 150–250 palavras por seção, com contexto e links.</p>
+        </div>
+        <div class="p-section" style="border-top:1px solid var(--line)">
+          <h4 style="font-size:12px">Pessoas relacionadas</h4>
+          <p style="font-size:10px;color:var(--muted);margin:0">Carolina Maria de Jesus · Abdias Nascimento · Conceição Evaristo</p>
+        </div>
+        <footer class="footer-wf" style="padding:14px;display:block;font-size:9px"><b>SANKOFA 360</b>Fontes e créditos.</footer>
+      </div>
+    </div>
+    <div class="annotations">
+      <h3>Decisões desta tela</h3>
+      <ol>
+        <li>Menu vira botão acessível; a navegação não depende de hover.</li>
+        <li>O índice da jornada vira uma faixa horizontal rolável com indicador de seção ativa.</li>
+        <li>Blocos de fonte permanecem visíveis e expansíveis.</li>
+        <li>Tipografia fluida e alvos de toque de pelo menos 44 px.</li>
+        <li>Nenhum scroll horizontal; imagens e tabelas se adaptam.</li>
+      </ol>
+    </div>
+  </section>
+
+  <p class="small">Próximo passo: aprovar a arquitetura e este mapa visual. Depois, iniciar a Fase 1 com a estrutura, o design system e a página inicial.</p>
+</div>
+</body>
+</html>

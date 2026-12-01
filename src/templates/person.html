@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% from "partials/blocks.html" import render_blocks %}
+{% from "partials/sources.html" import render_sources %}
+
+{% block body_class %}page-person{% endblock %}
+
+{% block content %}
+<section class="person-hero">
+  <div class="container person-hero__grid">
+    <div>
+      <p class="eyebrow eyebrow--terra">Personalidade</p>
+      <h1>{{ person.name }}</h1>
+      <p class="person-hero__period">{{ person.period_display }}</p>
+      <p class="person-hero__short">{{ person.bio_short }}</p>
+      <div class="person-hero__areas tag-row">
+        {% for area in person.areas %}
+        <span class="tag tag--terra">{{ area_labels.get(area, area) }}</span>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="person-hero__plate">
+      <div class="plate">
+        <span class="plate__monogram" aria-hidden="true">{{ person.initials }}</span>
+        <span class="plate__caption">Placa tipográfica</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="person-body">
+    <div>
+      <section class="person-block" aria-labelledby="titulo-trajetoria">
+        <h2 id="titulo-trajetoria">Trajetória</h2>
+        {{ render_blocks(person.biography) }}
+      </section>
+
+      <section class="person-block" aria-labelledby="titulo-contribuicoes">
+        <h2 id="titulo-contribuicoes">Contribuições</h2>
+        {{ render_blocks(person.contributions) }}
+      </section>
+
+      <section class="person-block" aria-labelledby="titulo-contexto">
+        <h2 id="titulo-contexto">Contexto histórico</h2>
+        {{ render_blocks(person.historical_context) }}
+      </section>
+
+      {{ render_sources(person.source_refs, sources_by_id, "fontes") }}
+
+      <nav class="pager" aria-label="Navegação entre personalidades">
+        {% if prev_person %}
+        <a class="pager__link" href="{{ base }}personalidades/{{ prev_person.slug }}/index.html">
+          <span class="pager__label">← Perfil anterior</span>
+          <span class="pager__title">{{ prev_person.name }}</span>
+        </a>
+        {% else %}
+        <a class="pager__link" href="{{ base }}personalidades/index.html">
+          <span class="pager__label">← Voltar</span>
+          <span class="pager__title">Todas as personalidades</span>
+        </a>
+        {% endif %}
+
+        {% if next_person %}
+        <a class="pager__link pager__link--next" href="{{ base }}personalidades/{{ next_person.slug }}/index.html">
+          <span class="pager__label">Próximo perfil →</span>
+          <span class="pager__title">{{ next_person.name }}</span>
+        </a>
+        {% else %}
+        <a class="pager__link pager__link--next" href="{{ base }}personalidades/index.html">
+          <span class="pager__label">Continuar →</span>
+          <span class="pager__title">Todas as personalidades</span>
+        </a>
+        {% endif %}
+      </nav>
+    </div>
+
+    <aside class="person-aside" aria-label="Ficha da personalidade">
+      <div class="person-aside__box">
+        <h2>Ficha</h2>
+        <dl class="symbol-facts">
+          <dt>Nascimento</dt>
+          <dd>{% if person.birth_year %}{{ person.birth_year }}{% else %}Não documentado com precisão{% endif %}</dd>
+          <dt>Morte</dt>
+          <dd>{% if person.death_year %}{{ person.death_year }}{% else %}—{% endif %}</dd>
+          <dt>Período</dt>
+          <dd>{{ person.period_display }}</dd>
+          <dt>Áreas</dt>
+          <dd>{% for area in person.areas %}{{ area_labels.get(area, area) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd>
+        </dl>
+      </div>
+
+      <div class="person-aside__box">
+        <h2>Nota sobre a imagem</h2>
+        <p>Este perfil usa uma placa tipográfica em vez de retrato. Não há, no projeto, imagem licenciada com crédito e contexto verificados para esta pessoa. Preferimos a ausência à apropriação.</p>
+      </div>
+
+      <div class="person-aside__box">
+        <h2>Continuar</h2>
+        <p><a href="{{ base }}linha-do-tempo/index.html">Ver a linha do tempo</a><br><a href="{{ base }}personalidades/index.html">Outras personalidades</a></p>
+      </div>
+    </aside>
+  </div>
+</div>
+{% endblock %}

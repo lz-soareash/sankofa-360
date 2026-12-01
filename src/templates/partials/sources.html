@@ -1,0 +1,22 @@
+{% macro render_sources(refs, sources_by_id, anchor_id=None) %}
+<aside class="sources"{% if anchor_id %} id="{{ anchor_id }}"{% endif %} aria-label="Fontes desta seção">
+  <p class="sources__title">Fontes consultadas</p>
+  <ol>
+    {% for ref in refs %}
+      {% set source = sources_by_id.get(ref.source_id) %}
+      {% if source %}
+    <li>
+        {% if source.url %}
+      <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}<span class="visually-hidden"> (abre em nova aba)</span></a>
+        {% else %}
+      {{ source.title }}
+        {% endif %}
+      <span class="sources__locator">
+        {{ source.institution }}{% if ref.locator %} · {{ ref.locator }}{% endif %}{% if source.access_date %} · acesso em {{ source.access_date|data_br }}{% endif %}
+      </span>
+    </li>
+      {% endif %}
+    {% endfor %}
+  </ol>
+</aside>
+{% endmacro %}

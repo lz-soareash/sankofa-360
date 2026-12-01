@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block body_class %}page-journeys{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <p class="page-hero__meta"><span>Percurso</span><span aria-hidden="true">·</span><span>{{ counts.modules }} jornadas</span></p>
+    <h1>Seis jornadas, uma travessia</h1>
+    <p class="page-hero__lede">Cada jornada parte de uma pergunta condutora e reúne seções, marcos históricos, personalidades e fontes. Elas podem ser lidas em sequência ou consultadas conforme o interesse da aula.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="journey-list">
+      {% for module in modules %}
+      <a class="journey-row{% if module.accent == 'terracotta' %} journey-row--terra{% endif %}" href="{{ base }}jornadas/{{ module.slug }}/index.html">
+        <span class="journey-row__number" aria-hidden="true">{{ "%02d"|format(module.number) }}</span>
+        <div>
+          <h2 class="journey-row__title">{{ module.title }}</h2>
+          <p class="journey-row__subtitle">{{ module.subtitle }}</p>
+          <p class="journey-row__summary">{{ module.summary }}</p>
+        </div>
+        <div class="journey-row__aside">
+          <span>Pergunta condutora</span>
+          {{ module.guiding_question }}
+          <span style="margin-top:0.8rem">{{ module.section_count }} seções · {{ module.event_count }} marcos</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="callout callout--wide">
+      <span class="callout__title">Para usar em sala</span>
+      <p>O site foi desenhado para computadores, notebooks e projetores. A navegação funciona com mouse e teclado, e o conteúdo pode ser lido à distância. Não há cadastro, coleta de dados ou acompanhamento de progresso.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

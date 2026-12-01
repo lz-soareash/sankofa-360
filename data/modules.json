@@ -1,0 +1,118 @@
+{
+  "modules": [
+    {
+      "id": "m1",
+      "slug": "raizes",
+      "number": 1,
+      "title": "Raízes e ancestralidade",
+      "subtitle": "Antes da travessia, havia mundo",
+      "guiding_question": "O que a história africana nos ensina sobre conhecimento, organização e criação?",
+      "summary": "A África é um continente de povos, línguas e trajetórias diversas. Cidades, reinos, técnicas e formas de saber existiam muito antes da colonização europeia.",
+      "description": [
+        "A história da população negra no Brasil não começa com a escravização. Começa em um continente imenso, com milhares de línguas e uma multiplicidade de sociedades que criaram cidades, tecnologias, arte, comércio e formas próprias de organização.",
+        "Reconhecer essa diversidade é um exercício de precisão histórica e também de respeito: nenhuma cultura cabe em um único rótulo."
+      ],
+      "accent": "gold",
+      "source_refs": [
+        { "source_id": "src-unesco-gha", "locator": "Apresentação da coleção", "note": "Perspectiva africana sobre a história do continente." },
+        { "source_id": "src-met-aksum", "locator": "Seção sobre Aksum", "note": "Exemplo de cidade e reino africano." }
+      ],
+      "display_order": 1
+    },
+    {
+      "id": "m2",
+      "slug": "memoria",
+      "number": 2,
+      "title": "Memória, escravização e resistência",
+      "subtitle": "A travessia e as formas de recriar a vida",
+      "guiding_question": "Como pessoas submetidas à escravização construíram formas de vida, cultura e liberdade?",
+      "summary": "O tráfico transatlântico deslocou milhões de africanos para as Américas. No Brasil, a escravização durou séculos — e foi enfrentada por fugas, quilombos, revoltas e invenções cotidianas de liberdade.",
+      "description": [
+        "Entre os séculos XVI e XIX, o tráfico transatlântico deslocou à força milhões de pessoas do continente africano para as Américas. O Brasil foi o destino de uma parcela central desse sistema.",
+        "A história desse período não é apenas a história da violência. É também a história de pessoas que formaram famílias, criaram comunidades, preservaram saberes e lutaram pela liberdade de muitas maneiras."
+      ],
+      "accent": "terracotta",
+      "source_refs": [
+        { "source_id": "src-slavevoyages", "locator": "Base de dados e estimativas", "note": "Rotas e volumes do tráfico transatlântico." },
+        { "source_id": "src-unesco-routes", "locator": "Apresentação do programa", "note": "Memória e legado da escravização." }
+      ],
+      "display_order": 2
+    },
+    {
+      "id": "m3",
+      "slug": "abolicao",
+      "number": 3,
+      "title": "Abolição e luta por direitos",
+      "subtitle": "1888 não foi o fim",
+      "guiding_question": "O que mudou com a abolição e o que permaneceu na luta por cidadania?",
+      "summary": "A abolição de 1888 foi resultado de pressões e lutas. Depois dela, a população negra continuou enfrentando exclusão — e construiu organizações, imprensa e conquistas legais.",
+      "description": [
+        "A Lei Áurea, de 13 de maio de 1888, declarou extinta a escravidão no Brasil. A decisão foi resultado de décadas de luta de pessoas escravizadas, abolicionistas e organizações negras.",
+        "A liberdade formal não veio acompanhada de terra, escola, trabalho protegido ou igualdade. Compreender esse intervalo é essencial para entender o Brasil contemporâneo."
+      ],
+      "accent": "gold",
+      "source_refs": [
+        { "source_id": "src-lei-3353", "locator": "Art. 1º", "note": "Texto da lei que declara extinta a escravidão." },
+        { "source_id": "src-cf88", "locator": "Art. 68 do ADCT", "note": "Direito territorial quilombola." }
+      ],
+      "display_order": 3
+    },
+    {
+      "id": "m4",
+      "slug": "cultura",
+      "number": 4,
+      "title": "Cultura, identidade e contribuições",
+      "subtitle": "Autoria, criação e presença",
+      "guiding_question": "Como a produção negra moldou a cultura, a ciência e a vida social brasileira?",
+      "summary": "Literatura, música, religiosidade, ciência, artes e esporte: a presença negra é estruturante na formação do Brasil — não um detalhe acrescentado depois.",
+      "description": [
+        "A cultura brasileira foi formada por presenças negras que criaram linguagem, música, comida, técnica, fé e pensamento. Reconhecer isso é reconhecer autoria, não apenas influência.",
+        "Esta jornada apresenta trajetórias e obras com contexto, evitando transformar pessoas e tradições em símbolos vazios."
+      ],
+      "accent": "terracotta",
+      "source_refs": [
+        { "source_id": "src-museu-afro-brasil", "locator": "Acervo e missão", "note": "Universos culturais africanos e afro-brasileiros." },
+        { "source_id": "src-iphan-capoeira", "locator": "Ficha do bem cultural", "note": "Capoeira como patrimônio cultural." }
+      ],
+      "display_order": 4
+    },
+    {
+      "id": "m5",
+      "slug": "racismo",
+      "number": 5,
+      "title": "Racismo e sociedade contemporânea",
+      "subtitle": "Estruturas que persistem",
+      "guiding_question": "Como o racismo se manifesta hoje e por que ele é estrutural?",
+      "summary": "O racismo não é apenas opinião individual: ele opera em instituições, normas e desigualdades acumuladas. Conceitos, dados e formas de enfrentamento.",
+      "description": [
+        "O racismo no Brasil não se resume a insultos ou atitudes isoladas. Ele se manifesta em desigualdades de renda, escolaridade, moradia, segurança e representação.",
+        "Nomear essas camadas é o primeiro passo para enfrentá-las. Os dados ajudam a ver o problema; as histórias lembram que por trás de cada número existem pessoas."
+      ],
+      "accent": "gold",
+      "source_refs": [
+        { "source_id": "src-lei-12288", "locator": "Art. 1º, parágrafo único", "note": "Definições legais de discriminação e desigualdade racial." },
+        { "source_id": "src-ibge-desigualdades", "locator": "Indicadores gerais", "note": "Desigualdades por cor ou raça." }
+      ],
+      "display_order": 5
+    },
+    {
+      "id": "m6",
+      "slug": "reflexao",
+      "number": 6,
+      "title": "Reflexão e transformação",
+      "subtitle": "Voltar para seguir",
+      "guiding_question": "O que podemos fazer, no cotidiano, para transformar as relações raciais?",
+      "summary": "Encerramento da experiência: memória como método, responsabilidade compartilhada e conexão entre passado, presente e futuro.",
+      "description": [
+        "Sankofa significa voltar e buscar. Não por nostalgia, mas porque conhecer a história permite agir com mais consciência no presente.",
+        "Esta última jornada não pede respostas, notas ou formulários. Propõe uma pausa: o que você leva daqui?"
+      ],
+      "accent": "terracotta",
+      "source_refs": [
+        { "source_id": "src-nmaahc-sankofa", "locator": "Verbetes sobre Adinkra", "note": "Significado de Sankofa." },
+        { "source_id": "src-mec-orientacoes", "locator": "Diretrizes pedagógicas", "note": "Educação das relações étnico-raciais." }
+      ],
+      "display_order": 6
+    }
+  ]
+}

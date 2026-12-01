@@ -1,0 +1,198 @@
+{% extends "base.html" %}
+
+{% block body_class %}page-home{% endblock %}
+
+{% block content %}
+<section class="home-hero" aria-labelledby="titulo-inicio">
+  <div class="container home-hero__grid">
+    <div class="home-hero__content">
+      <p class="eyebrow">Memória · História · Consciência</p>
+      <h1 class="home-hero__title" id="titulo-inicio">Voltar ao passado<br> para <em>transformar</em><br> o presente.</h1>
+      <p class="home-hero__lede">Uma experiência digital sobre ancestralidade, história e cultura afro-brasileira. Seis jornadas para entender o que veio antes, o que atravessou o Atlântico e o que continua em movimento.</p>
+
+      <div class="home-hero__actions">
+        <a class="btn" href="{{ base }}jornadas/raizes/index.html">Começar pelas raízes <span class="btn__arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="{{ base }}sankofa/index.html">Entender o Sankofa</a>
+      </div>
+
+      <dl class="home-hero__facts">
+        <div class="home-hero__fact">
+          <dt>{{ counts.modules }}</dt>
+          <dd>jornadas</dd>
+        </div>
+        <div class="home-hero__fact">
+          <dt>{{ counts.timeline }}</dt>
+          <dd>marcos históricos</dd>
+        </div>
+        <div class="home-hero__fact">
+          <dt>{{ counts.people }}</dt>
+          <dd>personalidades</dd>
+        </div>
+        <div class="home-hero__fact">
+          <dt>{{ counts.sources }}</dt>
+          <dd>fontes catalogadas</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="home-hero__visual">
+      <div class="emblem">
+        <img src="{{ base }}assets/img/sankofa-passaro.svg" alt="Desenho de um pássaro estilizado com a cabeça voltada para trás, segurando um ovo no bico." width="360" height="360">
+      </div>
+      <p class="home-hero__caption">
+        <strong>Sankofa</strong>
+        Símbolo Adinkra do povo Akan: voltar e buscar o que ficou. Não por saudade — por consciência.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-label="Apresentação do projeto">
+  <div class="container">
+    <div class="manifesto">
+      <p class="manifesto__statement">A história negra não começa na dor. Começa antes — e <em>continua</em> depois.</p>
+      <div class="manifesto__text">
+        <p>Antes da travessia, havia cidades, reinos, línguas, técnicas e formas de conhecimento. Durante a escravização, houve resistência em muitas formas: fugas, quilombos, música, fé, invenção cotidiana. Depois da abolição, houve luta por direitos — e ela continua.</p>
+        <p>O Sankofa 360 organiza essa história em seis jornadas. O objetivo não é resumir cinco séculos em uma página, mas oferecer caminhos para compreender, com fontes verificáveis, como o passado permanece no presente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="titulo-jornadas">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Percurso</p>
+        <h2 id="titulo-jornadas">Seis jornadas, uma travessia</h2>
+      </div>
+      <p>Cada jornada tem uma pergunta condutora. Elas podem ser percorridas em ordem ou consultadas separadamente.</p>
+    </div>
+
+    <div class="grid grid--3">
+      {% for module in modules %}
+      <a class="journey-card{% if module.accent == 'terracotta' %} journey-card--terra{% endif %}" href="{{ base }}jornadas/{{ module.slug }}/index.html">
+        <div class="journey-card__top">
+          <span class="journey-card__number">{{ "%02d"|format(module.number) }}</span>
+          <span class="journey-card__meta">{{ module.section_count }} seções</span>
+        </div>
+        <h3 class="journey-card__title">{{ module.title }}</h3>
+        <p class="journey-card__subtitle">{{ module.subtitle }}</p>
+        <p class="journey-card__summary">{{ module.summary }}</p>
+        <div class="journey-card__foot">
+          <span>Abrir jornada</span>
+          <span class="journey-card__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="titulo-sankofa">
+  <div class="container">
+    <div class="sankofa-band">
+      <div class="sankofa-band__emblem">
+        <div class="emblem">
+          <img src="{{ base }}assets/img/sankofa-coracao.svg" alt="Coração estilizado com duas espirais internas, em traço dourado." width="200" height="200">
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow">O símbolo</p>
+        <h2 id="titulo-sankofa">Voltar e buscar</h2>
+        <p>Sankofa é um símbolo Adinkra do povo Akan, da África Ocidental. A imagem do pássaro que olha para trás enquanto segura um ovo está associada à ideia de que é preciso aprender com o passado para construir o futuro. Aqui, o símbolo é usado com nome, origem e significado — não como ornamento.</p>
+        <a class="text-link" href="{{ base }}sankofa/index.html">Conhecer a história do símbolo <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="titulo-figuras">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Escala</p>
+        <h2 id="titulo-figuras">O que esta experiência reúne</h2>
+      </div>
+      <p>Conteúdo em expansão. A Fase 1 entrega a fundação; as jornadas serão aprofundadas na próxima etapa.</p>
+    </div>
+
+    <dl class="figures">
+      <div class="figures__item">
+        <dt class="figures__label">Jornadas temáticas</dt>
+        <dd class="figures__value">{{ counts.modules }}</dd>
+      </div>
+      <div class="figures__item">
+        <dt class="figures__label">Marcos na linha do tempo</dt>
+        <dd class="figures__value">{{ counts.timeline }}</dd>
+      </div>
+      <div class="figures__item">
+        <dt class="figures__label">Personalidades com perfil</dt>
+        <dd class="figures__value">{{ counts.people }}</dd>
+      </div>
+      <div class="figures__item">
+        <dt class="figures__label">Fontes verificáveis</dt>
+        <dd class="figures__value">{{ counts.sources }}</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="titulo-tempo">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Linha do tempo</p>
+        <h2 id="titulo-tempo">Cinco séculos, muitos começos</h2>
+      </div>
+      <a class="section-head__link" href="{{ base }}linha-do-tempo/index.html">Ver linha do tempo completa</a>
+    </div>
+
+    <div class="timeline-preview">
+      {% for event in timeline_preview %}
+      <article class="timeline-preview__item">
+        <span class="timeline-preview__date">{{ event.date_display }}</span>
+        <h3 class="timeline-preview__title">{{ event.title }}</h3>
+        <p class="timeline-preview__text">{{ event.description }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--bordered" aria-labelledby="titulo-pessoas">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Presenças</p>
+        <h2 id="titulo-pessoas">Quem construiu e continua construindo</h2>
+      </div>
+      <a class="section-head__link" href="{{ base }}personalidades/index.html">Todas as personalidades</a>
+    </div>
+
+    <div class="people-grid">
+      {% for person in people_preview %}
+      <a class="person-card" href="{{ base }}personalidades/{{ person.slug }}/index.html">
+        <div class="person-card__plate">
+          <span class="person-card__initials" aria-hidden="true">{{ person.initials }}</span>
+        </div>
+        <div class="person-card__body">
+          <h3 class="person-card__name">{{ person.name }}</h3>
+          <span class="person-card__period">{{ person.period_display }}</span>
+          <p class="person-card__bio">{{ person.bio_short }}</p>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="closing-band" aria-labelledby="titulo-fechamento">
+  <div class="container closing-band__inner">
+    <p class="eyebrow">Encerramento</p>
+    <h2 id="titulo-fechamento">A memória é uma forma de justiça.</h2>
+    <p>Não há quiz, pontuação ou formulário. Há uma pergunta que fica: o que você leva daqui para o seu presente?</p>
+    <a class="btn" href="{{ base }}jornadas/index.html">Percorrer as seis jornadas <span class="btn__arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+{% endblock %}

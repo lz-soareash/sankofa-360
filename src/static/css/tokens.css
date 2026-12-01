@@ -1,0 +1,82 @@
+/* ============================================================
+   Sankofa 360 — tokens de design
+   Paleta, tipografia, espaçamento e movimento.
+   ============================================================ */
+
+:root {
+  /* Cor — fundos */
+  --ink: #0b0a08;
+  --ink-2: #100e0b;
+  --charcoal: #16130f;
+  --surface: #1a1611;
+  --surface-2: #201a14;
+  --brown: #2a1c12;
+  --brown-soft: #3b2618;
+
+  /* Cor — acentos */
+  --gold: #c9a227;
+  --gold-soft: #d6b25e;
+  --gold-dim: rgba(201, 162, 39, 0.28);
+  --terracotta: #c2673c;
+  --terracotta-deep: #b4552d;
+
+  /* Cor — texto */
+  --cream: #f4ede1;
+  --sand: #e8dcc8;
+  --muted: #a79a88;
+  --muted-2: #8a7f70;
+
+  /* Cor — linhas */
+  --line: rgba(201, 162, 39, 0.18);
+  --line-soft: rgba(232, 220, 200, 0.1);
+
+  --focus: #f2c94c;
+
+  /* Tipografia */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Archivo", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --step--1: clamp(0.78rem, 0.76rem + 0.1vw, 0.84rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.08rem);
+  --step-1: clamp(1.18rem, 1.1rem + 0.4vw, 1.35rem);
+  --step-2: clamp(1.45rem, 1.3rem + 0.7vw, 1.85rem);
+  --step-3: clamp(1.8rem, 1.55rem + 1.1vw, 2.5rem);
+  --step-4: clamp(2.2rem, 1.7rem + 2vw, 3.4rem);
+  --step-5: clamp(2.8rem, 1.9rem + 3.4vw, 5rem);
+
+  /* Espaço */
+  --space-1: 0.35rem;
+  --space-2: 0.6rem;
+  --space-3: 0.9rem;
+  --space-4: 1.35rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4.5rem;
+  --space-8: 6.5rem;
+
+  --container: 1180px;
+  --container-wide: 1320px;
+  --measure: 68ch;
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+
+  --shadow-soft: 0 18px 50px -28px rgba(0, 0, 0, 0.9);
+  --shadow-glow: 0 0 90px -20px rgba(201, 162, 39, 0.22);
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur: 260ms;
+  --dur-slow: 520ms;
+
+  --header-h: 76px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}

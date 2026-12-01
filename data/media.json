@@ -1,0 +1,38 @@
+{
+  "media": [
+    {
+      "id": "media-sankofa-passaro",
+      "file": "assets/img/sankofa-passaro.svg",
+      "alt": "Desenho vetorial de um pássaro estilizado com a cabeça voltada para trás, segurando um ovo no bico, em traço dourado sobre fundo escuro.",
+      "caption": "Sankofa: o pássaro que volta para buscar. Desenho vetorial original inspirado no símbolo Adinkra do povo Akan.",
+      "author": "Sankofa 360",
+      "institution": "Projeto Sankofa 360",
+      "license": "Obra original do projeto",
+      "license_url": null,
+      "source_url": null,
+      "access_date": "2026-11-26",
+      "width": 240,
+      "height": 240,
+      "type": "ilustracao",
+      "origin": "original",
+      "sensitivity_note": "Símbolo cultural Akan; usar sempre com nome, origem e significado."
+    },
+    {
+      "id": "media-sankofa-coracao",
+      "file": "assets/img/sankofa-coracao.svg",
+      "alt": "Desenho vetorial de um coração estilizado com duas espirais internas, em traço dourado.",
+      "caption": "Variante em coração do símbolo Sankofa, também associada ao povo Akan. Desenho vetorial original.",
+      "author": "Sankofa 360",
+      "institution": "Projeto Sankofa 360",
+      "license": "Obra original do projeto",
+      "license_url": null,
+      "source_url": null,
+      "access_date": "2026-11-26",
+      "width": 240,
+      "height": 240,
+      "type": "ilustracao",
+      "origin": "original",
+      "sensitivity_note": "Variante simbólica; não substitui a explicação do símbolo do pássaro."
+    }
+  ]
+}

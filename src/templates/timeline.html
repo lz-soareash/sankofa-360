@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% from "partials/blocks.html" import render_blocks %}
+
+{% block body_class %}page-timeline{% endblock %}
+
+{% block content %}
+<section class="timeline-hero">
+  <div class="container">
+    <p class="page-hero__meta"><span>Linha do tempo</span><span aria-hidden="true">·</span><span>{{ counts.timeline }} marcos</span></p>
+    <h1>Cinco séculos, muitos começos</h1>
+    <p>Uma seleção de processos históricos entre o continente africano e o Brasil. Cada marco traz contexto, fontes e conexão com uma jornada. A lista não é exaustiva: é um mapa inicial, com datas verificáveis.</p>
+  </div>
+</section>
+
+<section class="timeline-page">
+  <div class="container">
+    <div class="timeline-filters" role="group" aria-label="Filtrar marcos por período">
+      <span class="timeline-filters__label">Período</span>
+      <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Todos</button>
+      {% for key, label in period_labels.items() %}
+      <button class="filter-btn" type="button" data-filter="{{ key }}" aria-pressed="false">{{ label }}</button>
+      {% endfor %}
+    </div>
+
+    <p class="timeline-status" role="status" aria-live="polite">Mostrando {{ counts.timeline }} marcos.</p>
+
+    <h2 class="visually-hidden">Marcos históricos</h2>
+
+    <div class="timeline-legend" aria-hidden="true">
+      <span><i></i> Marco geral</span>
+      <span><i class="terra"></i> Escravização e resistência</span>
+      <span>Clique em um marco para ler o contexto.</span>
+    </div>
+
+    <ol class="timeline">
+      {% for event in timeline_events %}
+      <li class="timeline__item" data-period="{{ event.period }}">
+        <span class="timeline__date">{{ event.date_display }}</span>
+        <span class="timeline__dot" aria-hidden="true"></span>
+
+        <details class="timeline__card" id="{{ event.id }}">
+          <summary class="timeline__summary">
+            <span>
+              <h3>{{ event.title }}</h3>
+              <p>{{ event.description }}</p>
+            </span>
+            <span class="timeline__toggle" aria-hidden="true">+</span>
+          </summary>
+
+          <div class="timeline__body">
+            {{ render_blocks(event.historical_context) }}
+
+            <div class="timeline__foot">
+              {% if event.module %}
+              <span class="timeline__module">Jornada: <a href="{{ base }}jornadas/{{ event.module.slug }}/index.html">{{ event.module.title }}</a></span>
+              {% endif %}
+              <div class="tag-row">
+                {% for theme in event.themes %}
+                <span class="tag">{{ theme_labels.get(theme, theme) }}</span>
+                {% endfor %}
+              </div>
+            </div>
+
+            {% if event.sources %}
+            <p class="event-sources">
+              <span>Fontes:</span>
+              {% for source in event.sources %}
+              <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}<span class="visually-hidden"> (abre em nova aba)</span></a>{% if not loop.last %}; {% endif %}
+              {% endfor %}
+            </p>
+            {% endif %}
+          </div>
+        </details>
+      </li>
+      {% endfor %}
+    </ol>
+
+    <p class="timeline-note">Datas com precisão de século ou período indicam processos, não acontecimentos isolados. Onde a documentação é imprecisa, a imprecisão é mostrada — não escondida.</p>
+  </div>
+</section>
+{% endblock %}

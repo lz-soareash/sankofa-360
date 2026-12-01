@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block body_class %}page-people{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero--terracotta">
+  <div class="container">
+    <p class="page-hero__meta"><span>Personalidades</span><span aria-hidden="true">·</span><span>{{ counts.people }} perfis</span></p>
+    <h1>Presenças que atravessam o tempo</h1>
+    <p class="page-hero__lede">Uma seleção inicial de pessoas cujas trajetórias ajudam a entender resistência, arte, ciência e pensamento no Brasil. Não é um ranking, nem uma lista definitiva.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="people-grid">
+      {% for person in people %}
+      <a class="person-card" href="{{ base }}personalidades/{{ person.slug }}/index.html">
+        <div class="person-card__plate">
+          <span class="person-card__initials" aria-hidden="true">{{ person.initials }}</span>
+        </div>
+        <div class="person-card__body">
+          <h2 class="person-card__name">{{ person.name }}</h2>
+          <span class="person-card__period">{{ person.period_display }}</span>
+          <p class="person-card__bio">{{ person.bio_short }}</p>
+          <div class="person-card__areas tag-row">
+            {% for area in person.areas %}
+            <span class="tag">{{ area_labels.get(area, area) }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="callout callout--wide">
+      <span class="callout__title">Sobre a seleção</span>
+      <p>Os perfis reúnem pessoas de períodos e áreas diferentes. A escolha não pretende esgotar a história negra brasileira: muitas outras trajetórias poderiam estar aqui. Cada perfil indica as fontes usadas e evita transformar a pessoa em símbolo sem contexto.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

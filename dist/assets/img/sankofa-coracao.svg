@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="sankofaHeartTitle sankofaHeartDesc">
+  <title id="sankofaHeartTitle">Sankofa — variante em coração</title>
+  <desc id="sankofaHeartDesc">Coração estilizado com duas espirais internas, em traço dourado, dentro de um círculo fino.</desc>
+  <g fill="none" stroke="#C9A227" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="120" cy="120" r="108" stroke-width="1" opacity="0.35"/>
+    <path d="M120 196 C58 156 36 118 36 94 C36 70 52 54 76 54 C96 54 110 66 120 82 C130 66 144 54 164 54 C188 54 204 70 204 94 C204 118 182 156 120 196 Z"/>
+    <path d="M101 112 C93 96 101 82 114 85" stroke-width="3"/>
+    <path d="M139 112 C147 96 139 82 126 85" stroke-width="3"/>
+  </g>
+</svg>

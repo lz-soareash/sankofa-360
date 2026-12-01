@@ -1,0 +1,36 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="{{ base }}index.html">
+          <img class="brand-mark" src="{{ base }}assets/img/sankofa-passaro.svg" alt="" width="34" height="34">
+          <span class="brand-text">
+            <span class="brand-name">Sankofa 360</span>
+            <span class="brand-tag">Memória em movimento</span>
+          </span>
+        </a>
+        <p>{{ site.footer.note }}</p>
+      </div>
+
+      {% for column in site.footer.columns %}
+      <div class="footer-col">
+        <h3>{{ column.title }}</h3>
+        <ul>
+          {% for link in column.links %}
+          <li><a href="{{ base }}{{ link.href }}">{{ link.label }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="footer-bottom">
+      <p>© {{ site.year }} {{ site.author }}. Conteúdo educativo, sem fins comerciais.</p>
+      <nav aria-label="Links do projeto">
+        <a href="{{ base }}referencias/index.html">Referências</a>
+        <a href="{{ base }}creditos/index.html">Créditos</a>
+        <a href="{{ base }}sobre/index.html">Sobre</a>
+      </nav>
+    </div>
+  </div>
+</footer>

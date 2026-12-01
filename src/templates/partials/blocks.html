@@ -1,0 +1,25 @@
+{% macro render_blocks(blocks) %}
+<div class="block-flow">
+  {% for block in blocks %}
+    {% if block.type == "paragraph" %}
+  <p>{{ block.text }}</p>
+    {% elif block.type == "callout" %}
+  <aside class="callout">
+    {% if block.title %}<span class="callout__title">{{ block.title }}</span>{% endif %}
+    <p>{{ block.text }}</p>
+  </aside>
+    {% elif block.type == "quote" %}
+  <blockquote class="pullquote">
+    <p>“{{ block.text }}”</p>
+    {% if block.attribution %}<cite>{{ block.attribution }}</cite>{% endif %}
+  </blockquote>
+    {% elif block.type == "list" %}
+  <ul class="marker-list">
+      {% for item in block["items"] %}
+    <li>{{ item }}</li>
+      {% endfor %}
+  </ul>
+    {% endif %}
+  {% endfor %}
+</div>
+{% endmacro %}

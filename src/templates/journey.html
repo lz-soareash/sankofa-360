@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% from "partials/blocks.html" import render_blocks %}
+{% from "partials/sources.html" import render_sources %}
+
+{% block body_class %}page-journey{% endblock %}
+
+{% block content %}
+<section class="journey-hero{% if module.accent == 'terracotta' %} journey-hero--terra{% endif %}">
+  <span class="journey-hero__watermark" aria-hidden="true">{{ "%02d"|format(module.number) }}</span>
+  <div class="container">
+    <div class="journey-hero__inner">
+      <p class="eyebrow{% if module.accent == 'terracotta' %} eyebrow--terra{% endif %}">Jornada {{ "%02d"|format(module.number) }}</p>
+      <h1>{{ module.title }}</h1>
+      <p class="journey-hero__subtitle">{{ module.subtitle }}</p>
+      <p class="journey-hero__question"><strong>Pergunta condutora</strong>{{ module.guiding_question }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" aria-label="Abertura da jornada">
+  <div class="journey-intro">
+    {% for paragraph in module.description %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="container">
+  <div class="journey-layout">
+    <div class="journey-body journey-content">
+      {% for section in sections %}
+      <section class="content-section" id="secao-{{ loop.index }}" aria-labelledby="secao-titulo-{{ loop.index }}">
+        <div class="content-section__head">
+          <span class="content-section__index" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span>
+          <div>
+            <h2 id="secao-titulo-{{ loop.index }}">{{ section.title }}</h2>
+            {% if section.subtitle %}<p class="content-section__subtitle">{{ section.subtitle }}</p>{% endif %}
+          </div>
+        </div>
+        {{ render_blocks(section.body) }}
+      </section>
+      {% endfor %}
+
+      {% if related_events %}
+      <section class="content-section" aria-labelledby="titulo-marcos">
+        <div class="content-section__head">
+          <span class="content-section__index" aria-hidden="true">→</span>
+          <div>
+            <h2 id="titulo-marcos">Marcos desta jornada</h2>
+            <p class="content-section__subtitle">Datas e processos relacionados ao percurso</p>
+          </div>
+        </div>
+        <ul class="journey-events">
+          {% for event in related_events %}
+          <li>
+            <span class="journey-events__date">{{ event.date_display }}</span>
+            <a href="{{ base }}linha-do-tempo/index.html#{{ event.id }}">{{ event.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+
+      {{ render_sources(module_sources, sources_by_id, "fontes") }}
+
+      <nav class="pager" aria-label="Navegação entre jornadas">
+        {% if prev_module %}
+        <a class="pager__link" href="{{ base }}jornadas/{{ prev_module.slug }}/index.html">
+          <span class="pager__label">← Jornada anterior</span>
+          <span class="pager__title">{{ prev_module.title }}</span>
+        </a>
+        {% else %}
+        <a class="pager__link" href="{{ base }}jornadas/index.html">
+          <span class="pager__label">← Voltar</span>
+          <span class="pager__title">Todas as jornadas</span>
+        </a>
+        {% endif %}
+
+        {% if next_module %}
+        <a class="pager__link pager__link--next" href="{{ base }}jornadas/{{ next_module.slug }}/index.html">
+          <span class="pager__label">Próxima jornada →</span>
+          <span class="pager__title">{{ next_module.title }}</span>
+        </a>
+        {% else %}
+        <a class="pager__link pager__link--next" href="{{ base }}personalidades/index.html">
+          <span class="pager__label">Continuar →</span>
+          <span class="pager__title">Personalidades</span>
+        </a>
+        {% endif %}
+      </nav>
+    </div>
+
+    <aside class="toc" aria-label="Índice da jornada">
+      <p class="toc__title">Nesta jornada</p>
+      <ol>
+        {% for section in sections %}
+        <li><a href="#secao-{{ loop.index }}">{{ section.title }}</a></li>
+        {% endfor %}
+        {% if related_events %}
+        <li><a href="#titulo-marcos">Marcos desta jornada</a></li>
+        {% endif %}
+        <li><a href="#fontes">Fontes</a></li>
+      </ol>
+    </aside>
+  </div>
+</div>
+{% endblock %}

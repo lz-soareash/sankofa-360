@@ -1,0 +1,862 @@
+{
+  "timeline_events": [
+    {
+      "id": "ev-aksum",
+      "title": "Reino de Aksum",
+      "description": "Cidade e reino no nordeste da África, ligado ao comércio do Mar Vermelho.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Aksum tornou-se um centro urbano de língua ge'ez nas terras altas da atual Etiópia e Eritreia. Cunhou moedas de ouro a partir do século III, construiu estelas funerárias monumentais e, no século IV, o rei Ezana adotou o cristianismo. O porto de Adulis conectava a região a redes comerciais que iam do Império Romano à Índia."
+        }
+      ],
+      "date_display": "século I–VII",
+      "date_iso": null,
+      "sort_year": 100,
+      "date_precision": "century",
+      "period": "africa",
+      "themes": [
+        "conhecimento",
+        "comercio"
+      ],
+      "module_id": "m1",
+      "source_refs": [
+        {
+          "source_id": "src-met-aksum",
+          "locator": "Seção sobre Aksum",
+          "note": "Comércio, moedas e cristianismo."
+        },
+        {
+          "source_id": "src-met-aksum-stelae",
+          "locator": "Ensaio",
+          "note": "Estelas e arquitetura."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 1
+    },
+    {
+      "id": "ev-zimbabwe",
+      "title": "Grande Zimbábue",
+      "description": "Conjunto de muralhas de pedra e centro político no sul da África.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Entre os séculos XI e XV, o Grande Zimbábue reuniu um extenso conjunto de construções em pedra, incluindo o Grande Recinto. O sítio participava do comércio com a costa do Oceano Índico, trocando ouro, marfim e outros produtos. Sua arquitetura demonstra domínio técnico e organização política de longo alcance."
+        }
+      ],
+      "date_display": "século XI–XV",
+      "date_iso": null,
+      "sort_year": 1100,
+      "date_precision": "century",
+      "period": "africa",
+      "themes": [
+        "conhecimento",
+        "comercio"
+      ],
+      "module_id": "m1",
+      "source_refs": [
+        {
+          "source_id": "src-met-zimbabwe",
+          "locator": "Ensaio",
+          "note": "Arquitetura, comércio e cronologia."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 2
+    },
+    {
+      "id": "ev-mali",
+      "title": "Império do Mali",
+      "description": "Estado que controlou rotas transaarianas e centros de estudo na África Ocidental.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Consolidado no século XIII, o Império do Mali articulou cidades e rotas comerciais entre a África Ocidental e o norte do continente. Timbuktu tornou-se um importante centro de circulação de manuscritos e conhecimento. A riqueza e a organização do império impressionaram viajantes que o descreveram."
+        }
+      ],
+      "date_display": "século XIII–XVI",
+      "date_iso": null,
+      "sort_year": 1235,
+      "date_precision": "century",
+      "period": "africa",
+      "themes": [
+        "conhecimento",
+        "comercio"
+      ],
+      "module_id": "m1",
+      "source_refs": [
+        {
+          "source_id": "src-unesco-gha-v5",
+          "locator": "Capítulos sobre Estados da África Ocidental",
+          "note": "Mali, comércio transaariano e centros de saber."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 3
+    },
+    {
+      "id": "ev-benin",
+      "title": "Reino do Benim",
+      "description": "Reino na região da atual Nigéria, conhecido pela metalurgia e pelas placas de bronze.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "O Reino do Benim desenvolveu-se na região da atual Nigéria — não deve ser confundido com o país vizinho de mesmo nome. Sua produção artística em bronze e marfim, ligada à realeza, é um dos conjuntos mais estudados da arte africana. O reino manteve comércio e relações diplomáticas com europeus a partir do século XV."
+        }
+      ],
+      "date_display": "século XIII–XIX",
+      "date_iso": null,
+      "sort_year": 1300,
+      "date_precision": "century",
+      "period": "africa",
+      "themes": [
+        "conhecimento",
+        "cultura"
+      ],
+      "module_id": "m1",
+      "source_refs": [
+        {
+          "source_id": "src-unesco-gha",
+          "locator": "Coleção",
+          "note": "História dos Estados africanos."
+        },
+        {
+          "source_id": "src-smithsonian-nmafa",
+          "locator": "Coleção",
+          "note": "Arte africana e contexto material."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 4
+    },
+    {
+      "id": "ev-trafico",
+      "title": "Tráfico transatlântico",
+      "description": "Sistema de deslocamento forçado de milhões de africanos para as Américas.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A base de dados SlaveVoyages reúne registros de viagens ocorridas entre 1514 e 1866. O tráfico não foi um conjunto de episódios isolados, mas um sistema organizado, com portos, rotas, financiamento e lucros. O Brasil foi um dos principais destinos desse fluxo forçado."
+        }
+      ],
+      "date_display": "1514–1866",
+      "date_iso": null,
+      "sort_year": 1514,
+      "date_precision": "period",
+      "period": "colonial",
+      "themes": [
+        "resistencia",
+        "memoria"
+      ],
+      "module_id": "m2",
+      "source_refs": [
+        {
+          "source_id": "src-slavevoyages",
+          "locator": "Base de dados",
+          "note": "Período coberto e rotas."
+        },
+        {
+          "source_id": "src-unesco-routes",
+          "locator": "Programa",
+          "note": "Dimensão histórica da escravização."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 5
+    },
+    {
+      "id": "ev-palmares",
+      "title": "Quilombo dos Palmares",
+      "description": "A maior e mais duradoura experiência quilombola do período colonial brasileiro.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Na região da Serra da Barriga, entre Pernambuco e Alagoas, Palmares reuniu ao longo do século XVII milhares de pessoas — africanas, afrodescendentes e outras — em comunidades organizadas. Havia produção agrícola, defesa militar e comércio. O quilombo resistiu a sucessivas expedições coloniais."
+        }
+      ],
+      "date_display": "século XVII",
+      "date_iso": null,
+      "sort_year": 1600,
+      "date_precision": "century",
+      "period": "colonial",
+      "themes": [
+        "resistencia"
+      ],
+      "module_id": "m2",
+      "source_refs": [
+        {
+          "source_id": "src-palmares-zumbi",
+          "locator": "História de Palmares",
+          "note": "Formação, organização e resistência."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 6
+    },
+    {
+      "id": "ev-zumbi",
+      "title": "Morte de Zumbi dos Palmares",
+      "description": "Data que se tornou o Dia Nacional de Zumbi e da Consciência Negra.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Zumbi foi uma das principais lideranças de Palmares. Sua morte, em 20 de novembro de 1695, passou a ser lembrada como marco da resistência negra no Brasil. A data foi posteriormente instituída como Dia Nacional da Consciência Negra e, em 2023, reconhecida como feriado nacional."
+        }
+      ],
+      "date_display": "20/11/1695",
+      "date_iso": "1695-11-20",
+      "sort_year": 1695,
+      "date_precision": "day",
+      "period": "colonial",
+      "themes": [
+        "resistencia",
+        "memoria"
+      ],
+      "module_id": "m2",
+      "source_refs": [
+        {
+          "source_id": "src-palmares-zumbi",
+          "locator": "História de Zumbi",
+          "note": "Data e significado."
+        },
+        {
+          "source_id": "src-lei-14759",
+          "locator": "Art. 1º",
+          "note": "Feriado nacional."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 7
+    },
+    {
+      "id": "ev-1850",
+      "title": "Lei Eusébio de Queirós",
+      "description": "Lei que estabeleceu medidas de repressão ao tráfico de africanos.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Lei nº 581, de 4 de setembro de 1850, definiu penalidades para o tráfico de africanos no Império. Ela faz parte do conjunto de medidas que, ao longo do século XIX, tornaram o tráfico cada vez mais difícil — embora a escravidão tenha continuado por quase quatro décadas."
+        }
+      ],
+      "date_display": "1850",
+      "date_iso": "1850-09-04",
+      "sort_year": 1850,
+      "date_precision": "day",
+      "period": "imperio",
+      "themes": [
+        "direitos"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-lei-581",
+          "locator": "Ementa e artigos",
+          "note": "Repressão ao tráfico."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 8
+    },
+    {
+      "id": "ev-1871",
+      "title": "Lei do Ventre Livre",
+      "description": "Declarou livres os filhos de mulheres escravizadas, mantendo vínculos de tutela.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Lei nº 2.040, de 28 de setembro de 1871, declarou livres os filhos de mulheres escravizadas nascidos a partir daquela data. A lei, porém, manteve obrigações de tutela e trabalho que limitavam a liberdade efetiva das crianças. Foi uma medida gradual, não o fim da escravidão."
+        }
+      ],
+      "date_display": "1871",
+      "date_iso": "1871-09-28",
+      "sort_year": 1871,
+      "date_precision": "day",
+      "period": "imperio",
+      "themes": [
+        "direitos"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-quadro-lim",
+          "locator": "Verbetação da Lei nº 2.040",
+          "note": "Conteúdo da lei."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 9
+    },
+    {
+      "id": "ev-1885",
+      "title": "Lei dos Sexagenários",
+      "description": "Libertou pessoas com 60 anos ou mais, com condições restritivas.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Lei nº 3.270, de 28 de setembro de 1885, previu a libertação de pessoas escravizadas com 60 anos ou mais. Como poucas pessoas chegavam a essa idade em condições de cativeiro, o impacto real foi limitado. A lei integra o processo gradual que antecedeu 1888."
+        }
+      ],
+      "date_display": "1885",
+      "date_iso": "1885-09-28",
+      "sort_year": 1885,
+      "date_precision": "day",
+      "period": "imperio",
+      "themes": [
+        "direitos"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-quadro-lim",
+          "locator": "Verbetação da Lei nº 3.270",
+          "note": "Conteúdo da lei."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 10
+    },
+    {
+      "id": "ev-1888",
+      "title": "Lei Áurea",
+      "description": "Declarou extinta a escravidão no Brasil, sem políticas de reparação.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Lei nº 3.353, de 13 de maio de 1888, declarou extinta a escravidão no Brasil. A decisão foi resultado de décadas de luta e pressão social, incluindo fugas, revoltas e atuação abolicionista. A lei não previu terra, escola, indenização ou proteção para as pessoas libertas."
+        }
+      ],
+      "date_display": "13/05/1888",
+      "date_iso": "1888-05-13",
+      "sort_year": 1888,
+      "date_precision": "day",
+      "period": "imperio",
+      "themes": [
+        "direitos",
+        "memoria"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-lei-3353",
+          "locator": "Art. 1º e 2º",
+          "note": "Texto da lei."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 11
+    },
+    {
+      "id": "ev-1944",
+      "title": "Teatro Experimental do Negro",
+      "description": "Fundado por Abdias Nascimento, colocou atores e temas negros no centro da cena.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "O Teatro Experimental do Negro (TEN) foi criado no Rio de Janeiro em 1944. Além de formar atores negros, o grupo debateu racismo, identidade e cidadania, articulando arte e política em um período de intensa exclusão."
+        }
+      ],
+      "date_display": "1944",
+      "date_iso": "1944",
+      "sort_year": 1944,
+      "date_precision": "year",
+      "period": "republica",
+      "themes": [
+        "cultura",
+        "resistencia"
+      ],
+      "module_id": "m4",
+      "source_refs": [
+        {
+          "source_id": "src-ipeafro-abdias",
+          "locator": "Biografia",
+          "note": "Criação e atuação do TEN."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 12
+    },
+    {
+      "id": "ev-1960",
+      "title": "Publicação de “Quarto de despejo”",
+      "description": "Diário de Carolina Maria de Jesus torna-se marco da literatura brasileira.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "O livro reúne registros do cotidiano de Carolina Maria de Jesus, catadora de papel que vivia na favela do Canindé, em São Paulo. Publicado em 1960, o diário ganhou leitores no Brasil e no exterior e deu visibilidade literária a uma voz até então ausente do cânone."
+        }
+      ],
+      "date_display": "1960",
+      "date_iso": "1960",
+      "sort_year": 1960,
+      "date_precision": "year",
+      "period": "republica",
+      "themes": [
+        "cultura"
+      ],
+      "module_id": "m4",
+      "source_refs": [
+        {
+          "source_id": "src-ims-carolina",
+          "locator": "Biografia e obra",
+          "note": "Publicação e contexto."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 13
+    },
+    {
+      "id": "ev-1988",
+      "title": "Constituição de 1988 e o art. 68 do ADCT",
+      "description": "Reconhece direitos culturais e a propriedade das terras quilombolas.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Constituição de 1988 reconheceu a diversidade cultural do país e, no art. 68 do Ato das Disposições Constitucionais Transitórias, garantiu aos remanescentes de comunidades quilombolas a propriedade definitiva de suas terras. A efetivação desse direito, porém, seguiu sendo objeto de disputa."
+        }
+      ],
+      "date_display": "05/10/1988",
+      "date_iso": "1988-10-05",
+      "sort_year": 1988,
+      "date_precision": "day",
+      "period": "republica",
+      "themes": [
+        "direitos"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-cf88",
+          "locator": "Art. 68 do ADCT",
+          "note": "Direito territorial."
+        },
+        {
+          "source_id": "src-isa-art68",
+          "locator": "Contexto histórico",
+          "note": "Conquista e efetivação."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 14
+    },
+    {
+      "id": "ev-1995",
+      "title": "Marcha Zumbi dos Palmares",
+      "description": "Mobilização nacional contra o racismo, pela cidadania e pela vida.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Em 20 de novembro de 1995, trezentos anos após a morte de Zumbi, a Marcha Zumbi dos Palmares reuniu em Brasília organizações e militantes do movimento negro. O evento deu visibilidade nacional à pauta racial e pressionou por políticas de igualdade."
+        }
+      ],
+      "date_display": "20/11/1995",
+      "date_iso": "1995-11-20",
+      "sort_year": 1995,
+      "date_precision": "day",
+      "period": "republica",
+      "themes": [
+        "resistencia",
+        "direitos",
+        "memoria"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-isa-marcha-1995",
+          "locator": "Contexto histórico",
+          "note": "Marcha e pauta."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 15
+    },
+    {
+      "id": "ev-2003",
+      "title": "Lei nº 10.639/2003",
+      "description": "Torna obrigatório o ensino de História e Cultura Afro-Brasileira.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A lei alterou a Lei de Diretrizes e Bases da Educação Nacional para incluir a obrigatoriedade do ensino de História e Cultura Afro-Brasileira nas escolas de ensino fundamental e médio. A medida foi uma conquista do movimento negro e um marco na educação das relações étnico-raciais."
+        }
+      ],
+      "date_display": "09/01/2003",
+      "date_iso": "2003-01-09",
+      "sort_year": 2003,
+      "date_precision": "day",
+      "period": "contemporaneo",
+      "themes": [
+        "direitos",
+        "educacao"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-lei-10639",
+          "locator": "Art. 26-A",
+          "note": "Obrigatoriedade do ensino."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 16
+    },
+    {
+      "id": "ev-2008",
+      "title": "Lei nº 11.645/2008",
+      "description": "Inclui a história e cultura afro-brasileira e indígena no currículo.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A lei ampliou a redação do art. 26-A da Lei de Diretrizes e Bases, incluindo a história e a cultura afro-brasileira e indígena. Com isso, reafirmou a obrigatoriedade do ensino e ampliou o escopo da educação para a diversidade."
+        }
+      ],
+      "date_display": "10/03/2008",
+      "date_iso": "2008-03-10",
+      "sort_year": 2008,
+      "date_precision": "day",
+      "period": "contemporaneo",
+      "themes": [
+        "direitos",
+        "educacao"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-lei-11645",
+          "locator": "Art. 26-A",
+          "note": "Nova redação."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 17
+    },
+    {
+      "id": "ev-2010",
+      "title": "Estatuto da Igualdade Racial",
+      "description": "Marco legal de direitos e políticas de promoção da igualdade racial.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Lei nº 12.288/2010 instituiu o Estatuto da Igualdade Racial, definindo discriminação racial e desigualdade racial e estabelecendo diretrizes para políticas públicas. O estatuto reconhece a cultura afro-brasileira e prevê medidas de promoção da igualdade."
+        }
+      ],
+      "date_display": "20/07/2010",
+      "date_iso": "2010-07-20",
+      "sort_year": 2010,
+      "date_precision": "day",
+      "period": "contemporaneo",
+      "themes": [
+        "direitos"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-lei-12288",
+          "locator": "Título I",
+          "note": "Definições e diretrizes."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 18
+    },
+    {
+      "id": "ev-2012",
+      "title": "Lei de Cotas",
+      "description": "Reserva de vagas em universidades e instituições federais.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Lei nº 12.711/2012 determinou que instituições federais de ensino superior e técnico reservassem parte de suas vagas para estudantes de escolas públicas, com recortes de renda e de cor ou raça. A política ampliou o acesso de estudantes negros e indígenas ao ensino superior."
+        }
+      ],
+      "date_display": "29/08/2012",
+      "date_iso": "2012-08-29",
+      "sort_year": 2012,
+      "date_precision": "day",
+      "period": "contemporaneo",
+      "themes": [
+        "direitos",
+        "educacao"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-lei-12711",
+          "locator": "Art. 1º e 3º",
+          "note": "Reserva de vagas."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 19
+    },
+    {
+      "id": "ev-2014",
+      "title": "Roda de Capoeira — patrimônio da humanidade",
+      "description": "Reconhecimento internacional da capoeira como prática cultural.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Roda de Capoeira foi registrada pelo IPHAN como patrimônio cultural brasileiro em 2008 e recebeu reconhecimento internacional em 2014. A prática reúne luta, dança, música e ritual, com forte vínculo com a história afro-brasileira."
+        }
+      ],
+      "date_display": "2014",
+      "date_iso": "2014",
+      "sort_year": 2014,
+      "date_precision": "year",
+      "period": "contemporaneo",
+      "themes": [
+        "cultura"
+      ],
+      "module_id": "m4",
+      "source_refs": [
+        {
+          "source_id": "src-iphan-capoeira",
+          "locator": "Ficha do bem cultural",
+          "note": "Registro e reconhecimento."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 20
+    },
+    {
+      "id": "ev-2022",
+      "title": "Censo 2022 e a população quilombola",
+      "description": "Primeira identificação oficial da população quilombola no Censo.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "O Censo 2022 identificou 1.327.802 pessoas quilombolas no Brasil, correspondendo a 0,65% da população. Foram contados 494 territórios quilombolas oficialmente delimitados, em 24 estados e no Distrito Federal. Os dados tornaram visível uma população historicamente subrepresentada nas estatísticas."
+        }
+      ],
+      "date_display": "2022",
+      "date_iso": "2022",
+      "sort_year": 2022,
+      "date_precision": "year",
+      "period": "contemporaneo",
+      "themes": [
+        "dados",
+        "memoria"
+      ],
+      "module_id": "m2",
+      "source_refs": [
+        {
+          "source_id": "src-ibge-quilombolas",
+          "locator": "Resultados do Censo 2022",
+          "note": "População e territórios."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 21
+    },
+    {
+      "id": "ev-2023",
+      "title": "20 de novembro torna-se feriado nacional",
+      "description": "Lei nº 14.759/2023 reconhece nacionalmente o Dia de Zumbi e da Consciência Negra.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Lei nº 14.759, de 21 de dezembro de 2023, declarou feriado nacional o Dia Nacional de Zumbi e da Consciência Negra, comemorado em 20 de novembro. A data homenageia Zumbi dos Palmares e marca a luta contra o racismo."
+        }
+      ],
+      "date_display": "21/12/2023",
+      "date_iso": "2023-12-21",
+      "sort_year": 2023,
+      "date_precision": "day",
+      "period": "contemporaneo",
+      "themes": [
+        "direitos",
+        "memoria"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-lei-14759",
+          "locator": "Art. 1º",
+          "note": "Instituição do feriado."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 28
+    },
+    {
+      "id": "ev-ife",
+      "title": "Ifé: cidade e arte",
+      "description": "Cidade iorubá na atual Nigéria, centro político, religioso e artístico.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Ifé, ou Ilé-Ifè, existe desde cerca do século VI e floresceu como cidade-estado entre os séculos XII e XV. Ficou conhecida pela escultura em terracota e em ligas de cobre, com cabeças e figuras naturalistas associadas à realeza. Sua influência política e cultural alcançou o Reino do Benim."
+        }
+      ],
+      "date_display": "século VI–XV",
+      "date_iso": null,
+      "sort_year": 600,
+      "date_precision": "century",
+      "period": "africa",
+      "themes": [
+        "conhecimento",
+        "cultura"
+      ],
+      "module_id": "m1",
+      "source_refs": [
+        {
+          "source_id": "src-met-ife",
+          "locator": "Ensaio",
+          "note": "Cidade, arte e realeza."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 23
+    },
+    {
+      "id": "ev-males",
+      "title": "Revolta dos Malês",
+      "description": "Levante de africanos escravizados e libertos em Salvador.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Em 25 de janeiro de 1835, cerca de 600 africanos escravizados e libertos se levantaram em Salvador. Muitos eram muçulmanos, chamados de malês, e a maioria era nagô. O levante durou cerca de quatro horas e foi reprimido com execuções, açoites, prisões e deportações."
+        }
+      ],
+      "date_display": "25/01/1835",
+      "date_iso": "1835-01-25",
+      "sort_year": 1835,
+      "date_precision": "day",
+      "period": "imperio",
+      "themes": [
+        "resistencia",
+        "direitos"
+      ],
+      "module_id": "m2",
+      "source_refs": [
+        {
+          "source_id": "src-scielo-males",
+          "locator": "Seção sobre a revolta",
+          "note": "Data, participantes e repressão."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 24
+    },
+    {
+      "id": "ev-chibata",
+      "title": "Revolta da Chibata",
+      "description": "Marinheiros negros se rebelam contra castigos físicos na Marinha.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Em 22 de novembro de 1910, marinheiros — quase todos negros — tomaram o comando de navios de guerra na Baía de Guanabara. Eles exigiam o fim dos castigos físicos e anistia. A revolta terminou em 27 de novembro, mas a anistia prometida não foi cumprida e os líderes foram perseguidos."
+        }
+      ],
+      "date_display": "22–27/11/1910",
+      "date_iso": "1910-11-22",
+      "sort_year": 1910,
+      "date_precision": "day",
+      "period": "republica",
+      "themes": [
+        "resistencia",
+        "direitos"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-arquivo-nacional-chibata",
+          "locator": "Artigo",
+          "note": "Revolta, reivindicações e repressão."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 25
+    },
+    {
+      "id": "ev-fnb",
+      "title": "Frente Negra Brasileira",
+      "description": "Maior organização negra do pós-abolição, com atuação educacional e política.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Fundada em São Paulo em 16 de setembro de 1931, a Frente Negra Brasileira combinou assistência, educação e reivindicação política. Em 1936, registrou-se como partido, mas foi extinta em 1937, quando o Estado Novo aboliu os partidos políticos."
+        }
+      ],
+      "date_display": "1931",
+      "date_iso": "1931-09-16",
+      "sort_year": 1931,
+      "date_precision": "year",
+      "period": "republica",
+      "themes": [
+        "resistencia",
+        "educacao",
+        "direitos"
+      ],
+      "module_id": "m3",
+      "source_refs": [
+        {
+          "source_id": "src-scielo-fnb",
+          "locator": "Artigo",
+          "note": "Fundação, partido e extinção."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 26
+    },
+    {
+      "id": "ev-mnu",
+      "title": "Movimento Negro Unificado",
+      "description": "Nova organização nacional contra o racismo, fundada em São Paulo.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "Em 18 de junho de 1978, entidades negras reunidas em São Paulo criaram o Movimento Unificado Contra a Discriminação Racial, embrião do Movimento Negro Unificado. Em 7 de julho, um ato nas escadarias do Teatro Municipal reuniu cerca de 2 mil pessoas."
+        }
+      ],
+      "date_display": "1978",
+      "date_iso": "1978-06-18",
+      "sort_year": 1978,
+      "date_precision": "year",
+      "period": "republica",
+      "themes": [
+        "resistencia",
+        "direitos"
+      ],
+      "module_id": "m5",
+      "source_refs": [
+        {
+          "source_id": "src-scielo-mnu",
+          "locator": "Seção sobre 1978",
+          "note": "Fundação e ato público."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 27
+    },
+    {
+      "id": "ev-14532",
+      "title": "Lei nº 14.532/2023",
+      "description": "Injúria racial passa a ser tipificada como crime de racismo.",
+      "historical_context": [
+        {
+          "type": "paragraph",
+          "text": "A Lei nº 14.532, de 11 de janeiro de 2023, alterou a Lei nº 7.716/1989 e o Código Penal para tipificar a injúria racial como crime de racismo. A norma também previu penas para o racismo religioso, recreativo e praticado em contextos esportivos ou artísticos."
+        }
+      ],
+      "date_display": "11/01/2023",
+      "date_iso": "2023-01-11",
+      "sort_year": 2023,
+      "date_precision": "day",
+      "period": "contemporaneo",
+      "themes": [
+        "direitos"
+      ],
+      "module_id": "m5",
+      "source_refs": [
+        {
+          "source_id": "src-lei-14532",
+          "locator": "Ementa e artigos",
+          "note": "Equiparação e penas."
+        }
+      ],
+      "media_refs": [],
+      "display_order": 22
+    }
+  ]
+}

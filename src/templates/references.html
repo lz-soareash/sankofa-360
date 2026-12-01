@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block body_class %}page-references{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <p class="page-hero__meta"><span>Referências</span><span aria-hidden="true">·</span><span>{{ counts.sources }} fontes</span></p>
+    <h1>De onde vem o que está aqui</h1>
+    <p class="page-hero__lede">Toda afirmação histórica do projeto deve poder ser rastreada até uma fonte verificável. Esta página reúne o catálogo completo, com instituição, autoria, data de publicação e data de acesso.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="callout callout--wide">
+      <span class="callout__title">Política de fontes</span>
+      <p>Priorizamos documentos oficiais, bases de dados acadêmicas, museus e instituições de pesquisa. Quando uma fonte é uma síntese ou material educativo, ela é identificada como tal. Nenhuma data, citação ou estatística foi inventada para preencher lacunas.</p>
+    </div>
+
+    {% for group in source_groups %}
+    <section class="ref-group" aria-labelledby="grupo-{{ group.key }}">
+      <h2 id="grupo-{{ group.key }}">{{ group.label }} <span>{{ group.sources|length }}</span></h2>
+      <ol class="ref-list">
+        {% for source in group.sources %}
+        <li>
+          <div>
+            <span class="ref-list__title">{{ source.title }}</span>
+            <span class="ref-list__meta">
+              {{ source.institution }}{% if source.author and source.author != source.institution %} · {{ source.author }}{% endif %}{% if source.publication_date %} · {{ source.publication_date|data_br }}{% endif %}
+            </span>
+            {% if source.url %}
+            <a class="ref-list__link" href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.url }}<span class="visually-hidden"> (abre em nova aba)</span></a></a>
+            {% endif %}
+            {% if source.notes %}<span class="ref-list__note">{{ source.notes }}</span>{% endif %}
+            <span class="ref-list__note">Acesso em {{ source.access_date|data_br }}.</span>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

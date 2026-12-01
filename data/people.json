@@ -1,0 +1,546 @@
+{
+  "people": [
+    {
+      "id": "p-zumbi",
+      "slug": "zumbi-dos-palmares",
+      "name": "Zumbi dos Palmares",
+      "birth_year": null,
+      "death_year": 1695,
+      "period_display": "século XVII",
+      "areas": [
+        "resistencia",
+        "politica"
+      ],
+      "bio_short": "Liderança do Quilombo dos Palmares e símbolo da luta pela liberdade no Brasil.",
+      "biography": [
+        "Zumbi foi uma das principais lideranças do Quilombo dos Palmares, comunidade que reuniu milhares de pessoas na Serra da Barriga, entre Pernambuco e Alagoas. A data de seu nascimento não é conhecida com precisão.",
+        "Sua morte, em 20 de novembro de 1695, tornou-se um marco da resistência negra. A data é hoje o Dia Nacional de Zumbi e da Consciência Negra, feriado nacional desde 2023."
+      ],
+      "contributions": [
+        "A trajetória de Zumbi está ligada à defesa de Palmares contra expedições coloniais. Sua memória foi reivindicada por gerações do movimento negro como símbolo de liberdade e de recusa à escravização.",
+        "O Parque Memorial Quilombo dos Palmares, na Serra da Barriga, mantém esse território como espaço de memória."
+      ],
+      "historical_context": [
+        "Palmares foi a experiência quilombola de maior duração e visibilidade no Brasil colonial. Organizou produção agrícola, defesa e comércio, e resistiu por boa parte do século XVII."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-palmares-zumbi",
+          "locator": "Texto sobre o 20 de novembro",
+          "note": "Zumbi, Palmares e a data."
+        },
+        {
+          "source_id": "src-lei-14759",
+          "locator": "Art. 1º",
+          "note": "Feriado nacional."
+        }
+      ],
+      "display_order": 1
+    },
+    {
+      "id": "p-carolina",
+      "slug": "carolina-maria-de-jesus",
+      "name": "Carolina Maria de Jesus",
+      "birth_year": 1914,
+      "death_year": 1977,
+      "period_display": "1914–1977",
+      "areas": [
+        "literatura"
+      ],
+      "bio_short": "Escritora e diarista que deu voz literária à vida na favela e se tornou referência da literatura brasileira.",
+      "biography": [
+        "Carolina Maria de Jesus nasceu em Minas Gerais em 1914 e viveu boa parte da vida em São Paulo, onde trabalhou como catadora de papel e criou os filhos na favela do Canindé.",
+        "Escrevia em cadernos que encontrava no lixo. Seus registros deram origem a “Quarto de despejo: diário de uma favelada”, publicado em 1960 e traduzido para vários idiomas."
+      ],
+      "contributions": [
+        "Sua obra deslocou o lugar de fala da literatura brasileira ao transformar a experiência de uma mulher negra e pobre em texto literário reconhecido.",
+        "Carolina deixou também poemas, romances e outros diários, que vêm sendo estudados e republicados nas últimas décadas."
+      ],
+      "historical_context": [
+        "A publicação ocorreu em um período de intensa urbanização e desigualdade, quando as favelas cresciam nas grandes cidades e raramente apareciam na literatura."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-ims-carolina",
+          "locator": "Biografia e obra",
+          "note": "Trajetória, publicação e legado."
+        }
+      ],
+      "display_order": 2
+    },
+    {
+      "id": "p-abdias",
+      "slug": "abdias-do-nascimento",
+      "name": "Abdias do Nascimento",
+      "birth_year": 1914,
+      "death_year": 2011,
+      "period_display": "1914–2011",
+      "areas": [
+        "artes",
+        "politica",
+        "ativismo",
+        "pensamento"
+      ],
+      "bio_short": "Fundador do Teatro Experimental do Negro, artista, intelectual e político.",
+      "biography": [
+        "Abdias do Nascimento nasceu em Franca, no interior de São Paulo, em 1914. Atuou como ator, dramaturgo, pintor, professor e parlamentar.",
+        "Em 1944, fundou no Rio de Janeiro o Teatro Experimental do Negro (TEN), que formou atores negros e levou ao palco temas ligados ao racismo e à identidade."
+      ],
+      "contributions": [
+        "Além do teatro, Abdias formulou o conceito de quilombismo e escreveu obras como “O genocídio do negro brasileiro” e “O quilombismo”, que criticam a ideia de democracia racial.",
+        "Como parlamentar, atuou na defesa de políticas de reparação e de valorização da cultura afro-brasileira."
+      ],
+      "historical_context": [
+        "Sua trajetória atravessa a ditadura militar, o exílio e a redemocratização, períodos em que o movimento negro reorganizou suas pautas e sua presença pública."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-ipeafro-abdias",
+          "locator": "Biografia",
+          "note": "TEN, quilombismo e atuação política."
+        }
+      ],
+      "display_order": 3
+    },
+    {
+      "id": "p-juliano",
+      "slug": "juliano-moreira",
+      "name": "Juliano Moreira",
+      "birth_year": 1873,
+      "death_year": 1933,
+      "period_display": "1873–1933",
+      "areas": [
+        "ciencia"
+      ],
+      "bio_short": "Médico psiquiatra que enfrentou as teorias raciais da ciência brasileira do início do século XX.",
+      "biography": [
+        "Juliano Moreira nasceu em Salvador em 1873 e formou-se em medicina. Dirigiu o Hospício Nacional de Alienados, no Rio de Janeiro, onde propôs mudanças no tratamento de pacientes.",
+        "Criticou as teorias que associavam doenças mentais a características raciais e defendeu uma abordagem clínica baseada em observação e ciência."
+      ],
+      "contributions": [
+        "Sua atuação ajudou a deslocar o debate psiquiátrico brasileiro e a desmontar argumentos do racismo científico, que usava a medicina para justificar hierarquias raciais.",
+        "É lembrado como uma das principais referências negras da história da saúde no Brasil."
+      ],
+      "historical_context": [
+        "No início do século XX, teorias raciais europeias circulavam amplamente nas faculdades de medicina brasileiras e serviam para justificar políticas de branqueamento."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-scielo-juliano",
+          "locator": "Artigo",
+          "note": "Trajetória e crítica ao racismo científico."
+        },
+        {
+          "source_id": "src-fiocruz-juliano",
+          "locator": "Reportagem",
+          "note": "Contexto biográfico."
+        }
+      ],
+      "display_order": 4
+    },
+    {
+      "id": "p-lelia",
+      "slug": "lelia-gonzalez",
+      "name": "Lélia Gonzalez",
+      "birth_year": 1935,
+      "death_year": 1994,
+      "period_display": "1935–1994",
+      "areas": [
+        "pensamento",
+        "ativismo",
+        "educacao"
+      ],
+      "bio_short": "Filósofa, antropóloga e ativista, referência do feminismo negro e do pensamento antirracista brasileiro.",
+      "biography": [
+        "Lélia Gonzalez nasceu em Belo Horizonte em 1935 e construiu carreira como professora, pesquisadora e militante no Rio de Janeiro.",
+        "Formada em História e Filosofia, com pós-graduação em Antropologia, lecionou em universidades e participou da fundação do Movimento Negro Unificado."
+      ],
+      "contributions": [
+        "Sua obra articulou raça, gênero e classe, criticando o mito da democracia racial e propondo o conceito de amefricanidade.",
+        "Textos como “Racismo e sexismo na cultura brasileira” seguem sendo referência nos estudos de gênero e relações raciais."
+      ],
+      "historical_context": [
+        "Sua produção se desenvolveu durante a ditadura militar e a redemocratização, quando o movimento negro e o movimento feminista se reorganizavam no Brasil."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-unicamp-lelia",
+          "locator": "Verbetação biográfica",
+          "note": "Vida, obra e atuação política."
+        }
+      ],
+      "display_order": 5
+    },
+    {
+      "id": "p-milton",
+      "slug": "milton-santos",
+      "name": "Milton Santos",
+      "birth_year": 1926,
+      "death_year": 2001,
+      "period_display": "1926–2001",
+      "areas": [
+        "ciencia",
+        "pensamento"
+      ],
+      "bio_short": "Geógrafo de projeção internacional, estudou o território, a globalização e as desigualdades.",
+      "biography": [
+        "Milton Santos nasceu em Brotas de Macaúbas, na Bahia, em 1926. Formou-se em Direito e fez doutorado em Geografia na Universidade de Strasbourg, na França.",
+        "Lecionou na Universidade Federal da Bahia, na UFRJ e na USP, além de instituições no exterior. Em 1994, recebeu o Prêmio Internacional de Geografia Vautrin Lud."
+      ],
+      "contributions": [
+        "Sua obra renovou a geografia ao tratar o espaço como instância social ativa, e não como simples cenário.",
+        "Estudou a globalização e seus efeitos sobre países e populações pobres, mostrando como o território reproduz desigualdades."
+      ],
+      "historical_context": [
+        "Sua trajetória foi marcada pelo exílio durante a ditadura militar e por uma atuação intelectual comprometida com a crítica das desigualdades sociais."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-miltonsantos",
+          "locator": "Biografia",
+          "note": "Formação, carreira e prêmio."
+        }
+      ],
+      "display_order": 6
+    },
+    {
+      "id": "p-gama",
+      "slug": "luis-gama",
+      "name": "Luís Gama",
+      "birth_year": 1830,
+      "death_year": 1882,
+      "period_display": "1830–1882",
+      "areas": [
+        "literatura",
+        "politica",
+        "ativismo"
+      ],
+      "bio_short": "Poeta, jornalista e advogado que usou o direito para libertar pessoas escravizadas.",
+      "biography": [
+        "Luiz Gonzaga Pinto da Gama nasceu em Salvador, em 1830, filho de uma mulher negra e de um homem branco de família portuguesa. Aos 10 anos, foi vendido pelo próprio pai como escravizado para saldar dívidas, embora tivesse nascido livre.",
+        "Levado para Lorena, no interior de São Paulo, aprendeu a ler e fugiu para a capital aos 18 anos. Sem formação acadêmica, tornou-se copista, jornalista, poeta e advogado, além de uma das principais vozes abolicionistas do país."
+      ],
+      "contributions": [
+        "Gama usou o conhecimento das leis para libertar pessoas escravizadas; segundo a Enciclopédia Itaú Cultural, conseguiu a libertação de mais de 500 pessoas até 1880.",
+        "Publicou “Primeiras Trovas Burlescas de Getulino” (1859), editou o “Diabo Coxo” (1864) e participou da criação de jornais como “Cabrião” e “Radical Paulistano”. Sua trajetória articula literatura, imprensa e luta jurídica."
+      ],
+      "historical_context": [
+        "Sua atuação ocorreu em um período de intensa disputa sobre a legalidade da escravidão e sobre os direitos das pessoas libertas."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-itaucultural-gama",
+          "locator": "Biografia",
+          "note": "Trajetória, obra e libertações."
+        }
+      ],
+      "display_order": 7
+    },
+    {
+      "id": "p-firmina",
+      "slug": "maria-firmina-dos-reis",
+      "name": "Maria Firmina dos Reis",
+      "birth_year": 1822,
+      "death_year": 1917,
+      "period_display": "1822–1917",
+      "areas": [
+        "literatura",
+        "educacao"
+      ],
+      "bio_short": "Primeira mulher negra a publicar um romance no Brasil, autora de “Úrsula”.",
+      "biography": [
+        "Maria Firmina dos Reis nasceu em São Luís, no Maranhão, em 1822, e morreu em Guimarães, no mesmo estado, em 1917. Foi professora, contista, poeta e romancista.",
+        "Em 1859, publicou “Úrsula”, considerado o primeiro romance de uma mulher negra no Brasil. A obra dá voz a personagens escravizados e critica a sociedade patriarcal e escravista."
+      ],
+      "contributions": [
+        "Firmina também escreveu o conto “A Escrava” (1887) e compôs hinos e canções. Em 1880, fundou uma escola gratuita de ensino misto, que teria sido obrigada a fechar no ano seguinte.",
+        "Sua obra antecipou temas da literatura abolicionista e afro-brasileira, embora tenha ficado muito tempo fora do cânone."
+      ],
+      "historical_context": [
+        "No Maranhão do século XIX, a educação de meninas era limitada, e a escravidão ainda era legal. A atuação de Firmina como professora e escritora ocorreu nesse contexto de restrições."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-itaucultural-firmina",
+          "locator": "Biografia e obra",
+          "note": "“Úrsula”, “A Escrava” e escola mista."
+        }
+      ],
+      "display_order": 8
+    },
+    {
+      "id": "p-reboucas",
+      "slug": "andre-reboucas",
+      "name": "André Rebouças",
+      "birth_year": 1838,
+      "death_year": 1898,
+      "period_display": "1838–1898",
+      "areas": [
+        "ciencia",
+        "politica",
+        "ativismo",
+        "pensamento"
+      ],
+      "bio_short": "Engenheiro, professor e abolicionista, defendeu reformas sociais e a democratização da terra.",
+      "biography": [
+        "André Pinto Rebouças nasceu em Cachoeira, na Bahia, em 13 de janeiro de 1838. Formou-se engenheiro, atuou em obras de portos, ferrovias e abastecimento de água e foi professor da Escola Politécnica.",
+        "Na década de 1880, tornou-se uma das principais lideranças abolicionistas. Após a Proclamação da República, exilou-se com a família imperial e viveu em Portugal, com uma viagem pelo continente africano entre 1892 e 1893."
+      ],
+      "contributions": [
+        "Rebouças participou de entidades como a Confederação Abolicionista e a Sociedade Brasileira contra a Escravidão. Defendia reformas profundas na estrutura fundiária e a democratização do acesso à terra.",
+        "Sua obra articula engenharia, modernização e justiça social, em uma perspectiva que via as obras públicas como condições para a cidadania."
+      ],
+      "historical_context": [
+        "Sua trajetória atravessa o Império, a abolição e a Proclamação da República, períodos de intensa transformação política e social."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-idisabel-reboucas",
+          "locator": "Biografia",
+          "note": "Formação, obras, abolicionismo e exílio."
+        }
+      ],
+      "display_order": 9
+    },
+    {
+      "id": "p-pixinguinha",
+      "slug": "pixinguinha",
+      "name": "Pixinguinha",
+      "birth_year": 1897,
+      "death_year": 1973,
+      "period_display": "1897–1973",
+      "areas": [
+        "musica"
+      ],
+      "bio_short": "Flautista, saxofonista, compositor e arranjador, uma das maiores referências do choro.",
+      "biography": [
+        "Alfredo da Rocha Vianna Filho nasceu no Rio de Janeiro em 1897 e morreu na mesma cidade em 1973. Instrumentista, compositor, orquestrador e maestro, dedicou-se sobretudo ao choro.",
+        "Em 1918, organizou com Donga o conjunto Oito Batutas, que inovou ao levar maxixes, batuques e choros ao centro do Rio. Em 1922, o grupo se apresentou em Buenos Aires e Paris."
+      ],
+      "contributions": [
+        "Pixinguinha incorporou elementos do jazz e das músicas afro-brasileiras à sua escrita, ampliando as possibilidades do choro. “Carinhoso”, gravada com sucesso em 1937, tornou-se um clássico.",
+        "Sua obra ajudou a consolidar a música popular brasileira como linguagem artística de circulação internacional."
+      ],
+      "historical_context": [
+        "Sua carreira acompanha a formação da indústria cultural brasileira, do rádio ao disco, e o debate sobre identidade nacional nas primeiras décadas do século XX."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-itaucultural-pixinguinha",
+          "locator": "Biografia e obra",
+          "note": "Oito Batutas, turnê e obra."
+        }
+      ],
+      "display_order": 10
+    },
+    {
+      "id": "p-clementina",
+      "slug": "clementina-de-jesus",
+      "name": "Clementina de Jesus",
+      "birth_year": 1902,
+      "death_year": 1987,
+      "period_display": "1902–1987",
+      "areas": [
+        "musica"
+      ],
+      "bio_short": "Cantora que levou jongos, partidos-altos e a tradição oral afro-brasileira ao palco.",
+      "biography": [
+        "Clementina de Jesus da Silva nasceu em Valença, no Rio de Janeiro, em 1902, e morreu no Rio de Janeiro em 1987. Trabalhou por mais de vinte anos como empregada doméstica.",
+        "Sua estreia profissional aconteceu aos 61 anos, em 1963, no show “O menestrel”. A voz grave e o repertório de tradição oral chamaram a atenção em um cenário dominado pela bossa nova e pela jovem-guarda."
+      ],
+      "contributions": [
+        "Em 1966, gravou seu primeiro disco solo, “Clementina de Jesus”, com jongos, partidos-altos e pontos de tradição afro-brasileira.",
+        "Sua interpretação deu visibilidade a sonoridades e histórias da cultura negra, contribuindo para o debate sobre memória e identidade na música brasileira."
+      ],
+      "historical_context": [
+        "Sua carreira se consolidou durante a ditadura militar, em um período de efervescência cultural e de disputas sobre o lugar da cultura popular."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-itaucultural-clementina",
+          "locator": "Biografia",
+          "note": "Trajetória, estreia e disco."
+        }
+      ],
+      "display_order": 11
+    },
+    {
+      "id": "p-grande-otelo",
+      "slug": "grande-otelo",
+      "name": "Grande Otelo",
+      "birth_year": 1915,
+      "death_year": 1993,
+      "period_display": "1915–1993",
+      "areas": [
+        "artes"
+      ],
+      "bio_short": "Ator, comediante, cantor e compositor, uma das maiores presenças do cinema e do teatro brasileiros.",
+      "biography": [
+        "Sebastião Bernardes de Souza Prata nasceu em Uberlândia, Minas Gerais, em 1915, e morreu em Paris, em 1993. Atuou como ator, comediante, cantor, compositor e poeta.",
+        "A partir dos anos 1940, participou de dezenas de filmes, especialmente das chanchadas da Atlântida. Seu improviso e sua expressão corporal marcaram o humor brasileiro."
+      ],
+      "contributions": [
+        "Em 1969, recebeu o Prêmio Molière por sua atuação em “Macunaíma”, de Joaquim Pedro de Andrade.",
+        "Sua trajetória ajudou a colocar a comédia popular no centro da produção cultural brasileira, ao mesmo tempo em que expôs os limites impostos aos artistas negros."
+      ],
+      "historical_context": [
+        "Sua carreira atravessa o cinema mudo, a era das chanchadas, o cinema novo e a televisão, acompanhando as transformações da cultura brasileira no século XX."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-itaucultural-grande-otelo",
+          "locator": "Biografia e obra",
+          "note": "Cinema, chanchadas e Prêmio Molière."
+        }
+      ],
+      "display_order": 12
+    },
+    {
+      "id": "p-beatriz",
+      "slug": "beatriz-nascimento",
+      "name": "Beatriz Nascimento",
+      "birth_year": 1942,
+      "death_year": 1995,
+      "period_display": "1942–1995",
+      "areas": [
+        "pensamento",
+        "ativismo",
+        "educacao",
+        "literatura"
+      ],
+      "bio_short": "Historiadora e ativista que renovou o estudo dos quilombos e da diáspora africana.",
+      "biography": [
+        "Maria Beatriz do Nascimento nasceu em Aracaju, em 1942, e morreu no Rio de Janeiro, em 1995. Historiadora, professora, escritora e ativista, dedicou-se ao estudo dos quilombos e da diáspora africana.",
+        "Em 1975, participou da fundação do Grupo de Trabalho André Rebouças (GTAR), na Universidade Federal Fluminense, considerado o primeiro coletivo negro criado em uma universidade brasileira."
+      ],
+      "contributions": [
+        "Beatriz propôs entender o quilombo como sistema social alternativo, fundado na liberdade e na valorização da identidade negra, e não apenas como refúgio.",
+        "Foi narradora e escritora do documentário “Orí” (1989), dirigido por Raquel Gerber, que aborda as migrações das populações negras e as ideias de comunidade produzidas nos quilombos."
+      ],
+      "historical_context": [
+        "Sua atuação ocorreu durante a ditadura militar e a redemocratização, quando o movimento negro e a universidade brasileira se confrontavam com o racismo e com o mito da democracia racial."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-itaucultural-beatriz",
+          "locator": "Biografia e obra",
+          "note": "GTAR, quilombos e “Orí”."
+        }
+      ],
+      "display_order": 13
+    },
+    {
+      "id": "p-sueli",
+      "slug": "sueli-carneiro",
+      "name": "Sueli Carneiro",
+      "birth_year": 1950,
+      "death_year": null,
+      "period_display": "1950–",
+      "areas": [
+        "pensamento",
+        "ativismo",
+        "educacao"
+      ],
+      "bio_short": "Filósofa e ativista, fundadora do Geledés e referência do feminismo negro brasileiro.",
+      "biography": [
+        "Aparecida Sueli Carneiro nasceu em São Paulo, em 1950. Filósofa, ativista e feminista negra, é uma das principais intelectuais do pensamento antirracista brasileiro.",
+        "Em 1988, fundou com outras companheiras o Geledés — Instituto da Mulher Negra, organização voltada para os direitos das mulheres negras."
+      ],
+      "contributions": [
+        "Em sua tese de doutorado, defendida em 2005 e publicada em 2023 como “Dispositivo de Racialidade”, analisa como a racialidade negra é construída como subalternidade e exclusão.",
+        "Sua obra discute o epistemicídio e a importância de políticas de igualdade, articulando filosofia, gênero e raça."
+      ],
+      "historical_context": [
+        "Sua trajetória se desenvolve entre a redemocratização, a Constituinte e a consolidação do movimento de mulheres negras no Brasil."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-unicamp-sueli",
+          "locator": "Vida e obra",
+          "note": "Geledés, tese e conceitos."
+        }
+      ],
+      "display_order": 14
+    },
+    {
+      "id": "p-antonieta",
+      "slug": "antonieta-de-barros",
+      "name": "Antonieta de Barros",
+      "birth_year": 1901,
+      "death_year": 1952,
+      "period_display": "1901–1952",
+      "areas": [
+        "educacao",
+        "politica",
+        "literatura"
+      ],
+      "bio_short": "Professora, jornalista e primeira deputada negra do Brasil.",
+      "biography": [
+        "Antonieta de Barros nasceu em Florianópolis, em 11 de julho de 1901, e morreu na mesma cidade, em 28 de março de 1952. Foi professora, jornalista e escritora.",
+        "Em 1934, elegeu-se deputada estadual por Santa Catarina, tornando-se a primeira mulher a ocupar uma cadeira no Parlamento catarinense e a primeira deputada negra do Brasil."
+      ],
+      "contributions": [
+        "Defendeu a educação pública e a valorização do magistério. Em 1948, participou da promulgação da lei que instituiu o Dia do Professor em Santa Catarina.",
+        "Publicou “Farrapos de Ideias” (1937), sob o pseudônimo “Maria da Ilha”, e atuou como professora e diretora escolar."
+      ],
+      "historical_context": [
+        "Sua eleição ocorreu no ano em que as mulheres brasileiras conquistaram o direito de votar e ser votadas, em um país marcado por exclusões de gênero e de raça."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-alesc-antonieta",
+          "locator": "Biografia",
+          "note": "Trajetória política e educacional."
+        }
+      ],
+      "display_order": 15
+    },
+    {
+      "id": "p-pele",
+      "slug": "pele",
+      "name": "Pelé",
+      "birth_year": 1940,
+      "death_year": 2022,
+      "period_display": "1940–2022",
+      "areas": [
+        "esporte"
+      ],
+      "bio_short": "Um dos maiores futebolistas da história, único jogador a vencer três Copas do Mundo.",
+      "biography": [
+        "Edson Arantes do Nascimento nasceu em Três Corações, Minas Gerais, em 23 de outubro de 1940, e morreu em São Paulo, em 29 de dezembro de 2022.",
+        "Começou a carreira profissional no Santos em 1956 e se tornou um dos primeiros ídolos globais do futebol. Pela seleção brasileira, venceu as Copas do Mundo de 1958, 1962 e 1970."
+      ],
+      "contributions": [
+        "Pelé ajudou a transformar o futebol em espetáculo de alcance mundial e se tornou uma referência de excelência esportiva.",
+        "Sua trajetória é frequentemente lembrada como exemplo da presença negra na construção da identidade esportiva brasileira."
+      ],
+      "historical_context": [
+        "Sua carreira acompanha a profissionalização e a internacionalização do futebol, além do processo de urbanização e modernização do Brasil no século XX."
+      ],
+      "image_id": null,
+      "source_refs": [
+        {
+          "source_id": "src-britannica-pele",
+          "locator": "Biografia",
+          "note": "Nascimento, Santos e Copas do Mundo."
+        }
+      ],
+      "display_order": 16
+    }
+  ]
+}

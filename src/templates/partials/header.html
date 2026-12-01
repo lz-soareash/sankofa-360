@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ base }}index.html">
+      <img class="brand-mark" src="{{ base }}assets/img/sankofa-passaro.svg" alt="" width="34" height="34">
+      <span class="brand-text">
+        <span class="brand-name">Sankofa 360</span>
+        <span class="brand-tag">Memória em movimento</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Navegação principal">
+      {% for item in site.nav %}
+      <a href="{{ base }}{{ item.href }}"{% if item.key == active_nav %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+  <div class="header-progress" aria-hidden="true"></div>
+</header>

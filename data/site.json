@@ -1,0 +1,38 @@
+{
+  "title": "Sankofa 360",
+  "tagline": "Voltar ao passado para transformar o presente",
+  "description": "Experiência digital educativa sobre ancestralidade, história e cultura afro-brasileira, identidade, resistência e combate ao racismo.",
+  "lang": "pt-BR",
+  "author": "Projeto Sankofa 360",
+  "year": 2026,
+  "nav": [
+    { "label": "Início", "href": "index.html", "key": "home" },
+    { "label": "Sankofa", "href": "sankofa/index.html", "key": "sankofa" },
+    { "label": "Jornadas", "href": "jornadas/index.html", "key": "journeys" },
+    { "label": "Linha do tempo", "href": "linha-do-tempo/index.html", "key": "timeline" },
+    { "label": "Personalidades", "href": "personalidades/index.html", "key": "people" },
+    { "label": "Referências", "href": "referencias/index.html", "key": "references" },
+    { "label": "Sobre", "href": "sobre/index.html", "key": "about" }
+  ],
+  "footer": {
+    "note": "Experiência educativa e cultural. Sem quizzes, sem pontuação, sem coleta de dados.",
+    "columns": [
+      {
+        "title": "Percorrer",
+        "links": [
+          { "label": "As seis jornadas", "href": "jornadas/index.html" },
+          { "label": "Linha do tempo", "href": "linha-do-tempo/index.html" },
+          { "label": "Personalidades", "href": "personalidades/index.html" }
+        ]
+      },
+      {
+        "title": "Projeto",
+        "links": [
+          { "label": "Sobre o Sankofa 360", "href": "sobre/index.html" },
+          { "label": "Referências", "href": "referencias/index.html" },
+          { "label": "Créditos", "href": "creditos/index.html" }
+        ]
+      }
+    ]
+  }
+}

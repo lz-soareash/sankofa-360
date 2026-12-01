@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% from "partials/sources.html" import render_sources %}
+
+{% block body_class %}page-sankofa{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <p class="page-hero__meta"><span>Símbolo</span><span aria-hidden="true">·</span><span>Povo Akan</span></p>
+    <h1>O pássaro que olha para trás</h1>
+    <p class="page-hero__lede">Sankofa não é uma logo. É um símbolo Adinkra com nome, origem e significado — e uma pergunta sobre a relação entre passado e futuro.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="journey-layout">
+      <div class="journey-body prose">
+        <h2>O que é Sankofa</h2>
+        <p>Sankofa é um símbolo Adinkra do povo Akan, da África Ocidental. A imagem mais conhecida mostra um pássaro com a cabeça voltada para trás, recolhendo um ovo. A composição é associada à ideia de que é preciso voltar ao que ficou para trás — conhecimento, memória, experiência — para seguir com mais consciência.</p>
+        <p>Adinkra é um conjunto de símbolos visuais dos Akan, com nomes e significados próprios. Eles aparecem em tecidos, objetos e construções, e cada um condensa uma ideia, um provérbio ou uma qualidade. Usar um Adinkra é, portanto, citar uma linguagem — não apenas preencher um espaço vazio.</p>
+
+        <figure class="sankofa-figure">
+          <div class="plate">
+            <img src="{{ base }}assets/img/sankofa-passaro.svg" alt="{{ media_passaro.alt }}" width="300" height="300">
+          </div>
+          <figcaption>
+            <span class="sankofa-figure__caption">{{ media_passaro.caption }}</span>
+            <span class="sankofa-figure__credit">Desenho: {{ media_passaro.author }} · {{ media_passaro.license }}</span>
+          </figcaption>
+        </figure>
+
+        <h2>Origem e contexto</h2>
+        <p>Os Akan formam um conjunto de povos da região que hoje corresponde a Gana e à Costa do Marfim. A tradição dos símbolos Adinkra é documentada sobretudo em tecidos cerimoniais, mas seu repertório visual também circula em outros suportes. Não se trata de um símbolo pan-africano genérico: ele tem origem e autoria cultural específicas.</p>
+        <p>Por isso, o Sankofa 360 usa o símbolo com cuidado. O pássaro não é apresentado como decoração étnica, nem como selo de autenticidade. Ele é o eixo conceitual do projeto: a ideia de que voltar não é retroceder.</p>
+
+        <h2>Como o símbolo é usado aqui</h2>
+        <ul class="marker-list">
+          <li>Sempre com nome, origem e significado explícitos.</li>
+          <li>Como princípio organizador das jornadas, não como ornamento repetido sem função.</li>
+          <li>Em desenhos vetoriais originais do projeto, inspirados na tradição — não como reprodução de um tecido histórico específico.</li>
+          <li>Sem misturar símbolos de origens diferentes como se fossem equivalentes.</li>
+        </ul>
+
+        <h2>Uma variante em coração</h2>
+        <p>O Sankofa também aparece em uma versão cujo contorno lembra um coração, com espirais internas. A variante mantém a associação com a ideia de retorno e memória. Neste projeto, ela é usada como elemento secundário — nunca substitui a explicação do símbolo principal.</p>
+
+        <div class="callout">
+          <span class="callout__title">Cuidado necessário</span>
+          <p>Símbolos culturais não são recursos decorativos neutros. Quando uma escola, um site ou uma campanha usa um Adinkra, é preciso dizer qual é o símbolo, de onde ele vem e o que significa. Sem isso, a homenagem vira apropriação.</p>
+        </div>
+
+        <h2>Voltar para seguir</h2>
+        <p>O nome do projeto reúne duas ideias: <strong>Sankofa</strong>, o retorno consciente ao passado, e <strong>360</strong>, a volta completa — o olhar que percorre o ciclo inteiro em vez de parar em um único ponto. A história afro-brasileira não cabe em uma linha reta. Ela pede idas e voltas, conexões e comparações.</p>
+        <p>É esse movimento que organiza as seis jornadas: das raízes africanas à reflexão sobre o presente.</p>
+
+        {{ render_sources(sankofa_sources, sources_by_id) }}
+      </div>
+
+      <aside class="toc" aria-label="Ficha do símbolo">
+        <p class="toc__title">Ficha do símbolo</p>
+        <dl class="symbol-facts">
+          <dt>Nome</dt>
+          <dd>Sankofa</dd>
+          <dt>Povo</dt>
+          <dd>Akan</dd>
+          <dt>Região</dt>
+          <dd>África Ocidental (Gana e Costa do Marfim)</dd>
+          <dt>Família</dt>
+          <dd>Símbolos Adinkra</dd>
+          <dt>Imagem</dt>
+          <dd>Pássaro com a cabeça voltada para trás</dd>
+          <dt>Ideia central</dt>
+          <dd>Voltar ao passado para compreender o presente</dd>
+          <dt>Uso neste projeto</dt>
+          <dd>Eixo conceitual e marca</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+{% endblock %}
